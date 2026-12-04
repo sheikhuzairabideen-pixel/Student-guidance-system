@@ -31,18 +31,18 @@ Update this file after every meaningful implementation change.
 - Verified `npm run typecheck` and `npm run build`.
 - Verified API flows against the running dev server (lost ID, lost ID + location, library timings, degree verification, vehicle pass, out-of-scope, direct route).
 - Added `.env.example` and a project README.
+- Visually verified the empty state, suggestion chips, cited answer card, office-visit card, location prompt, and the framed route on the Leaflet map.
+- Committed and pushed to GitHub (`6d76655`, `main`).
 
 ## In Progress
 
-- Visual verification of the assistant and directory pages in a browser.
-- Supabase end-to-end verification once Docker Desktop starts successfully.
+- Supabase end-to-end verification — **blocked**: Docker Desktop's Linux engine is not running, so `supabase start` cannot launch.
 
 ## Next Up
 
-1. Run the browser through the chat → navigation → map route flow and the directory filters.
-2. Start Docker Desktop, run `supabase start`, create `.env.local`, then `npm run db:reset && npm run seed`; confirm `/api/health` returns 200.
-3. Commit and push to `origin`.
-4. Optional: add API tests to CI and a screenshot to the README.
+1. Start Docker Desktop manually, run `supabase start`, create `.env.local`, then `npm run db:reset && npm run seed`; confirm `/api/health` returns 200.
+2. Re-run the chat flow against the database-backed hybrid retrieval.
+3. Optional: add API tests to CI and a screenshot to the README.
 
 ## Open Questions
 
