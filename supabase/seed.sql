@@ -1,0 +1,7 @@
+-- Seed data is loaded by the TypeScript scripts because handbook chunks need
+-- embeddings and the campus graph is generated from OSM.
+--
+--   npm run seed
+--
+-- This file is intentionally empty so `supabase db reset` can run without
+-- embedding a model in SQL.

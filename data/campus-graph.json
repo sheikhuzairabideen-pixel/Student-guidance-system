@@ -1,0 +1,5194 @@
+{
+  "meta": {
+    "source": "OpenStreetMap contributors (ODbL)",
+    "bbox": [
+      24.928,
+      67.11,
+      24.949,
+      67.129
+    ],
+    "generatedBy": "scripts/build-campus-graph.py",
+    "nodeCount": 376,
+    "edgeCount": 412
+  },
+  "nodes": [
+    {
+      "id": "landmark-admin",
+      "name": "Administration Block",
+      "lat": 24.9384159,
+      "lon": 67.1200377,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-arts-lobby",
+      "name": "Arts Lobby",
+      "lat": 24.9377814,
+      "lon": 67.1200725,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-bank",
+      "name": "NBP KU Branch",
+      "lat": 24.9398086,
+      "lon": 67.1197262,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-commerce",
+      "name": "Department of Commerce",
+      "lat": 24.9396217,
+      "lon": 67.1139498,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-football",
+      "name": "KU Football Ground",
+      "lat": 24.9355949,
+      "lon": 67.1169061,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-gate-silver-jubilee",
+      "name": "Silver Jubilee Gate (Main Entrance)",
+      "lat": 24.931111,
+      "lon": 67.118333,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-geography",
+      "name": "Department of Geography",
+      "lat": 24.9405514,
+      "lon": 67.1226039,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-gym",
+      "name": "Gymnasium",
+      "lat": 24.9377913,
+      "lon": 67.1180447,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-hostel",
+      "name": "Aiwan-e-Liaquat Girls Hostel",
+      "lat": 24.9401012,
+      "lon": 67.1186277,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-library",
+      "name": "Dr. Mahmud Husain Library",
+      "lat": 24.9394117,
+      "lon": 67.1207676,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-mass-comm",
+      "name": "Department of Mass Communication",
+      "lat": 24.9440389,
+      "lon": 67.1146536,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-microbiology",
+      "name": "Department of Microbiology",
+      "lat": 24.9399155,
+      "lon": 67.1184208,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-mosque",
+      "name": "Jamia Masjid Abu Bakar",
+      "lat": 24.9396493,
+      "lon": 67.1193859,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-pharmacy",
+      "name": "Faculty of Pharmacy",
+      "lat": 24.9407753,
+      "lon": 67.1177609,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-pharmacy-2",
+      "name": "Faculty of Pharmacy (main block)",
+      "lat": 24.9407753,
+      "lon": 67.1177609,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-science",
+      "name": "Faculty of Science area",
+      "lat": 24.9398,
+      "lon": 67.1186,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-shuttle",
+      "name": "University Shuttle Depot",
+      "lat": 24.9415924,
+      "lon": 67.1182217,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-ubit",
+      "name": "UBIT / Computer Science",
+      "lat": 24.9456162,
+      "lon": 67.115411,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-visual-arts",
+      "name": "Department of Visual Studies",
+      "lat": 24.9373786,
+      "lon": 67.1165711,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "landmark-zoology",
+      "name": "Department of Zoology",
+      "lat": 24.9408022,
+      "lon": 67.1193758,
+      "kind": "landmark",
+      "officeSlug": null
+    },
+    {
+      "id": "office-bank",
+      "name": "NBP KU Branch",
+      "lat": 24.9398086,
+      "lon": 67.1197262,
+      "kind": "office",
+      "officeSlug": "bank"
+    },
+    {
+      "id": "office-cafeteria",
+      "name": "Campus Cafeteria",
+      "lat": 24.9367576,
+      "lon": 67.1158279,
+      "kind": "office",
+      "officeSlug": "cafeteria"
+    },
+    {
+      "id": "office-campus-security",
+      "name": "Campus Security Office",
+      "lat": 24.93135,
+      "lon": 67.11845,
+      "kind": "office",
+      "officeSlug": "campus-security"
+    },
+    {
+      "id": "office-controller-examinations",
+      "name": "Examination Section",
+      "lat": 24.9382,
+      "lon": 67.11955,
+      "kind": "office",
+      "officeSlug": "controller-examinations"
+    },
+    {
+      "id": "office-cs-department",
+      "name": "Computer Science (UBIT)",
+      "lat": 24.9456162,
+      "lon": 67.115411,
+      "kind": "office",
+      "officeSlug": "cs-department"
+    },
+    {
+      "id": "office-faculty-arts-dean",
+      "name": "Faculty of Arts Dean",
+      "lat": 24.9375118,
+      "lon": 67.1196195,
+      "kind": "office",
+      "officeSlug": "faculty-arts-dean"
+    },
+    {
+      "id": "office-faculty-science-dean",
+      "name": "Faculty of Science Dean",
+      "lat": 24.9398,
+      "lon": 67.1186,
+      "kind": "office",
+      "officeSlug": "faculty-science-dean"
+    },
+    {
+      "id": "office-foreign-students-advisor",
+      "name": "Foreign Students' Advisor",
+      "lat": 24.9383,
+      "lon": 67.12028,
+      "kind": "office",
+      "officeSlug": "foreign-students-advisor"
+    },
+    {
+      "id": "office-hostel-administration",
+      "name": "Girls' Hostel Administration",
+      "lat": 24.9401012,
+      "lon": 67.1186277,
+      "kind": "office",
+      "officeSlug": "hostel-administration"
+    },
+    {
+      "id": "office-library",
+      "name": "Dr. Mahmud Husain Library",
+      "lat": 24.9394117,
+      "lon": 67.1207676,
+      "kind": "office",
+      "officeSlug": "library"
+    },
+    {
+      "id": "office-medical-clinic",
+      "name": "Medical Clinic",
+      "lat": 24.938,
+      "lon": 67.119,
+      "kind": "office",
+      "officeSlug": "medical-clinic"
+    },
+    {
+      "id": "office-physical-education",
+      "name": "Sports & Gymnasium",
+      "lat": 24.9377913,
+      "lon": 67.1180447,
+      "kind": "office",
+      "officeSlug": "physical-education"
+    },
+    {
+      "id": "office-qec",
+      "name": "Quality Enhancement Cell",
+      "lat": 24.93835,
+      "lon": 67.11985,
+      "kind": "office",
+      "officeSlug": "qec"
+    },
+    {
+      "id": "office-registrar",
+      "name": "Registrar",
+      "lat": 24.93862,
+      "lon": 67.11998,
+      "kind": "office",
+      "officeSlug": "registrar"
+    },
+    {
+      "id": "office-semester-examination-cell",
+      "name": "Semester Examination Cell",
+      "lat": 24.9381,
+      "lon": 67.11945,
+      "kind": "office",
+      "officeSlug": "semester-examination-cell"
+    },
+    {
+      "id": "office-sfao",
+      "name": "Financial Aid Office",
+      "lat": 24.93855,
+      "lon": 67.1198,
+      "kind": "office",
+      "officeSlug": "sfao"
+    },
+    {
+      "id": "office-sgcpb",
+      "name": "Guidance & Placement Bureau",
+      "lat": 24.93805,
+      "lon": 67.1204,
+      "kind": "office",
+      "officeSlug": "sgcpb"
+    },
+    {
+      "id": "office-students-advisor",
+      "name": "Students' Advisor",
+      "lat": 24.93845,
+      "lon": 67.1201,
+      "kind": "office",
+      "officeSlug": "students-advisor"
+    },
+    {
+      "id": "office-transport-office",
+      "name": "Transport Office",
+      "lat": 24.9415924,
+      "lon": 67.1182217,
+      "kind": "office",
+      "officeSlug": "transport-office"
+    },
+    {
+      "id": "office-verification-attestation",
+      "name": "Verification & Attestation",
+      "lat": 24.93862,
+      "lon": 67.11998,
+      "kind": "office",
+      "officeSlug": "verification-attestation"
+    },
+    {
+      "id": "osm-11244279419",
+      "name": null,
+      "lat": 24.9388791,
+      "lon": 67.1174122,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279420",
+      "name": null,
+      "lat": 24.9387702,
+      "lon": 67.117265,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279421",
+      "name": null,
+      "lat": 24.9386996,
+      "lon": 67.1170918,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279422",
+      "name": null,
+      "lat": 24.938672,
+      "lon": 67.1169043,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279423",
+      "name": null,
+      "lat": 24.9386894,
+      "lon": 67.1167153,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279424",
+      "name": null,
+      "lat": 24.9387506,
+      "lon": 67.1165377,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279425",
+      "name": null,
+      "lat": 24.9388514,
+      "lon": 67.1163836,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279426",
+      "name": null,
+      "lat": 24.9389848,
+      "lon": 67.1162636,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279427",
+      "name": null,
+      "lat": 24.9391419,
+      "lon": 67.1161857,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279428",
+      "name": null,
+      "lat": 24.939312,
+      "lon": 67.1161553,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279429",
+      "name": null,
+      "lat": 24.9394833,
+      "lon": 67.1161745,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279430",
+      "name": null,
+      "lat": 24.939784,
+      "lon": 67.1163531,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279431",
+      "name": null,
+      "lat": 24.9398929,
+      "lon": 67.1165003,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279432",
+      "name": null,
+      "lat": 24.9399635,
+      "lon": 67.1166735,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279433",
+      "name": null,
+      "lat": 24.939991,
+      "lon": 67.116861,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279434",
+      "name": null,
+      "lat": 24.9399736,
+      "lon": 67.11705,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279435",
+      "name": null,
+      "lat": 24.9399125,
+      "lon": 67.1172276,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244279436",
+      "name": null,
+      "lat": 24.9398117,
+      "lon": 67.1173817,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288137",
+      "name": null,
+      "lat": 24.9396783,
+      "lon": 67.1175017,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288138",
+      "name": null,
+      "lat": 24.9395212,
+      "lon": 67.1175796,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288139",
+      "name": null,
+      "lat": 24.9393511,
+      "lon": 67.11761,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288140",
+      "name": null,
+      "lat": 24.9391798,
+      "lon": 67.1175908,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288141",
+      "name": null,
+      "lat": 24.9390188,
+      "lon": 67.1175233,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288142",
+      "name": null,
+      "lat": 24.9396443,
+      "lon": 67.116242,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288147",
+      "name": null,
+      "lat": 24.9351772,
+      "lon": 67.12079,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288148",
+      "name": null,
+      "lat": 24.9353655,
+      "lon": 67.1211547,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288149",
+      "name": "KU Circular Road",
+      "lat": 24.9413477,
+      "lon": 67.1167309,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288150",
+      "name": null,
+      "lat": 24.9412581,
+      "lon": 67.1165445,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288151",
+      "name": null,
+      "lat": 24.9410438,
+      "lon": 67.1166771,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288152",
+      "name": null,
+      "lat": 24.9421407,
+      "lon": 67.1159985,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288153",
+      "name": null,
+      "lat": 24.9415965,
+      "lon": 67.1141271,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288154",
+      "name": null,
+      "lat": 24.9412002,
+      "lon": 67.1132819,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288155",
+      "name": null,
+      "lat": 24.9411222,
+      "lon": 67.114304,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288156",
+      "name": null,
+      "lat": 24.940809,
+      "lon": 67.113668,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288157",
+      "name": null,
+      "lat": 24.9407689,
+      "lon": 67.1136425,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288158",
+      "name": null,
+      "lat": 24.940758,
+      "lon": 67.1135366,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288159",
+      "name": null,
+      "lat": 24.9409732,
+      "lon": 67.1131168,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288160",
+      "name": null,
+      "lat": 24.9406887,
+      "lon": 67.1132858,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288205",
+      "name": null,
+      "lat": 24.9402835,
+      "lon": 67.1149795,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288206",
+      "name": null,
+      "lat": 24.9401132,
+      "lon": 67.1150795,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288207",
+      "name": null,
+      "lat": 24.9403629,
+      "lon": 67.1149329,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288208",
+      "name": null,
+      "lat": 24.9405881,
+      "lon": 67.1148085,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288211",
+      "name": null,
+      "lat": 24.9363805,
+      "lon": 67.1149553,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288255",
+      "name": null,
+      "lat": 24.9405955,
+      "lon": 67.1136208,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288256",
+      "name": null,
+      "lat": 24.9405805,
+      "lon": 67.1136073,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288257",
+      "name": null,
+      "lat": 24.9405714,
+      "lon": 67.1135886,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288258",
+      "name": null,
+      "lat": 24.9405695,
+      "lon": 67.1135674,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288259",
+      "name": null,
+      "lat": 24.9405751,
+      "lon": 67.113547,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288260",
+      "name": null,
+      "lat": 24.9406044,
+      "lon": 67.1135205,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288261",
+      "name": null,
+      "lat": 24.9406421,
+      "lon": 67.1135246,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288262",
+      "name": null,
+      "lat": 24.940657,
+      "lon": 67.1135381,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288263",
+      "name": null,
+      "lat": 24.9406661,
+      "lon": 67.1135569,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288264",
+      "name": null,
+      "lat": 24.940668,
+      "lon": 67.113578,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288265",
+      "name": null,
+      "lat": 24.9406624,
+      "lon": 67.1135984,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288266",
+      "name": null,
+      "lat": 24.9406502,
+      "lon": 67.1136149,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288267",
+      "name": null,
+      "lat": 24.9406331,
+      "lon": 67.1136249,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288268",
+      "name": null,
+      "lat": 24.9406139,
+      "lon": 67.113627,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11244288269",
+      "name": null,
+      "lat": 24.9406236,
+      "lon": 67.1135184,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438886200",
+      "name": null,
+      "lat": 24.9413416,
+      "lon": 67.1141206,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438886201",
+      "name": null,
+      "lat": 24.9410937,
+      "lon": 67.1142499,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438886202",
+      "name": null,
+      "lat": 24.9407869,
+      "lon": 67.1144923,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438898198",
+      "name": null,
+      "lat": 24.9404124,
+      "lon": 67.1156831,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438898199",
+      "name": null,
+      "lat": 24.9408629,
+      "lon": 67.1154148,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957957",
+      "name": null,
+      "lat": 24.9410635,
+      "lon": 67.1153076,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957958",
+      "name": null,
+      "lat": 24.9410934,
+      "lon": 67.1153,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957959",
+      "name": null,
+      "lat": 24.9411194,
+      "lon": 67.115305,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957960",
+      "name": null,
+      "lat": 24.9412221,
+      "lon": 67.1153008,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957961",
+      "name": null,
+      "lat": 24.9408382,
+      "lon": 67.1144635,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957962",
+      "name": null,
+      "lat": 24.9409807,
+      "lon": 67.1147729,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957963",
+      "name": null,
+      "lat": 24.9410285,
+      "lon": 67.1147456,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957964",
+      "name": null,
+      "lat": 24.9409379,
+      "lon": 67.1146807,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957965",
+      "name": null,
+      "lat": 24.940614,
+      "lon": 67.1148652,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957966",
+      "name": null,
+      "lat": 24.9413068,
+      "lon": 67.1155062,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957967",
+      "name": null,
+      "lat": 24.941297,
+      "lon": 67.1153815,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438957968",
+      "name": null,
+      "lat": 24.9414345,
+      "lon": 67.1154349,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962969",
+      "name": null,
+      "lat": 24.9412565,
+      "lon": 67.1153659,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962970",
+      "name": null,
+      "lat": 24.9411179,
+      "lon": 67.1150685,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962971",
+      "name": null,
+      "lat": 24.9412029,
+      "lon": 67.1150026,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962972",
+      "name": null,
+      "lat": 24.9412186,
+      "lon": 67.1147888,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962973",
+      "name": null,
+      "lat": 24.9411539,
+      "lon": 67.1143774,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962974",
+      "name": null,
+      "lat": 24.9411164,
+      "lon": 67.1143943,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962975",
+      "name": null,
+      "lat": 24.9410635,
+      "lon": 67.1144272,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962976",
+      "name": null,
+      "lat": 24.9410221,
+      "lon": 67.1144712,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962977",
+      "name": null,
+      "lat": 24.9409961,
+      "lon": 67.114548,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962978",
+      "name": null,
+      "lat": 24.9409892,
+      "lon": 67.1146291,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962979",
+      "name": null,
+      "lat": 24.9409953,
+      "lon": 67.1146841,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962980",
+      "name": null,
+      "lat": 24.9410122,
+      "lon": 67.1147204,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962981",
+      "name": null,
+      "lat": 24.9410505,
+      "lon": 67.1147635,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962982",
+      "name": null,
+      "lat": 24.9410941,
+      "lon": 67.1147804,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962983",
+      "name": null,
+      "lat": 24.9411554,
+      "lon": 67.1147854,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962984",
+      "name": null,
+      "lat": 24.9412198,
+      "lon": 67.1147888,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962985",
+      "name": null,
+      "lat": 24.9413875,
+      "lon": 67.1146646,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962986",
+      "name": null,
+      "lat": 24.9414044,
+      "lon": 67.1146444,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962987",
+      "name": null,
+      "lat": 24.9414067,
+      "lon": 67.1146224,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962988",
+      "name": null,
+      "lat": 24.9414029,
+      "lon": 67.1145894,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962989",
+      "name": null,
+      "lat": 24.9413906,
+      "lon": 67.1145565,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962990",
+      "name": null,
+      "lat": 24.9412646,
+      "lon": 67.1143038,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962991",
+      "name": null,
+      "lat": 24.9416266,
+      "lon": 67.1141848,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962992",
+      "name": null,
+      "lat": 24.9414484,
+      "lon": 67.1142036,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11438962993",
+      "name": null,
+      "lat": 24.941151,
+      "lon": 67.1143652,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11987884168",
+      "name": null,
+      "lat": 24.9394604,
+      "lon": 67.1216275,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11987941169",
+      "name": null,
+      "lat": 24.9394519,
+      "lon": 67.1215698,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11987941170",
+      "name": null,
+      "lat": 24.9394714,
+      "lon": 67.1214665,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11987941171",
+      "name": null,
+      "lat": 24.9395115,
+      "lon": 67.1214035,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11987941172",
+      "name": null,
+      "lat": 24.9393607,
+      "lon": 67.1215081,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11987941173",
+      "name": null,
+      "lat": 24.939323,
+      "lon": 67.1215135,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11987941174",
+      "name": null,
+      "lat": 24.9392817,
+      "lon": 67.1215242,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11987941175",
+      "name": null,
+      "lat": 24.9394811,
+      "lon": 67.1216811,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-11987941176",
+      "name": null,
+      "lat": 24.9395748,
+      "lon": 67.1213405,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12029875252",
+      "name": "KU Circular Road",
+      "lat": 24.9381236,
+      "lon": 67.112006,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12029875253",
+      "name": "KU Circular Road",
+      "lat": 24.9381781,
+      "lon": 67.1119628,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12029875254",
+      "name": "KU Circular Road",
+      "lat": 24.937426,
+      "lon": 67.1107967,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12176451545",
+      "name": null,
+      "lat": 24.9410222,
+      "lon": 67.1131475,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12176451546",
+      "name": null,
+      "lat": 24.9410845,
+      "lon": 67.1131681,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12176451547",
+      "name": null,
+      "lat": 24.9411427,
+      "lon": 67.1131807,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12176451548",
+      "name": null,
+      "lat": 24.9412072,
+      "lon": 67.113183,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12176451549",
+      "name": null,
+      "lat": 24.9412893,
+      "lon": 67.1131807,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12176451550",
+      "name": null,
+      "lat": 24.9413641,
+      "lon": 67.1131693,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12176451551",
+      "name": null,
+      "lat": 24.9414497,
+      "lon": 67.1131382,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12197864805",
+      "name": "KU Circular Road",
+      "lat": 24.9389139,
+      "lon": 67.118271,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-12197864806",
+      "name": "KU Circular Road",
+      "lat": 24.938867,
+      "lon": 67.1181679,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298356",
+      "name": "KU Circular Road",
+      "lat": 24.9354989,
+      "lon": 67.1198871,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298357",
+      "name": "KU Circular Road",
+      "lat": 24.9313646,
+      "lon": 67.118401,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298358",
+      "name": null,
+      "lat": 24.9343201,
+      "lon": 67.1169578,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298367",
+      "name": null,
+      "lat": 24.9354989,
+      "lon": 67.1156823,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298369",
+      "name": null,
+      "lat": 24.9352236,
+      "lon": 67.1160793,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298371",
+      "name": "KU Circular Road",
+      "lat": 24.9356962,
+      "lon": 67.1198085,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298373",
+      "name": "KU Circular Road",
+      "lat": 24.9377237,
+      "lon": 67.1188237,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298377",
+      "name": "KU Circular Road",
+      "lat": 24.9360923,
+      "lon": 67.11977,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298379",
+      "name": null,
+      "lat": 24.9343128,
+      "lon": 67.1167338,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298381",
+      "name": null,
+      "lat": 24.9364373,
+      "lon": 67.1154088,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298383",
+      "name": null,
+      "lat": 24.9360409,
+      "lon": 67.1154007,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298384",
+      "name": "KU Circular Road",
+      "lat": 24.9401021,
+      "lon": 67.1174645,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594298386",
+      "name": "KU Circular Road",
+      "lat": 24.9322854,
+      "lon": 67.1188371,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302910",
+      "name": null,
+      "lat": 24.9378394,
+      "lon": 67.1143359,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302912",
+      "name": "KU Circular Road",
+      "lat": 24.9357482,
+      "lon": 67.1199295,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302915",
+      "name": null,
+      "lat": 24.9387272,
+      "lon": 67.1141401,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302919",
+      "name": "KU Circular Road",
+      "lat": 24.9408885,
+      "lon": 67.117002,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302921",
+      "name": "KU Circular Road",
+      "lat": 24.940334,
+      "lon": 67.1174526,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302929",
+      "name": "KU Circular Road",
+      "lat": 24.9369485,
+      "lon": 67.1102122,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302930",
+      "name": "KU Circular Road",
+      "lat": 24.9361507,
+      "lon": 67.1198558,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302931",
+      "name": null,
+      "lat": 24.9371451,
+      "lon": 67.1148294,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302934",
+      "name": "KU Circular Road",
+      "lat": 24.9379797,
+      "lon": 67.111659,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302935",
+      "name": null,
+      "lat": 24.9368581,
+      "lon": 67.115213,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302937",
+      "name": null,
+      "lat": 24.9390583,
+      "lon": 67.1136962,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302938",
+      "name": "KU Circular Road",
+      "lat": 24.937486,
+      "lon": 67.1108774,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302940",
+      "name": "KU Circular Road",
+      "lat": 24.9391568,
+      "lon": 67.1134615,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302941",
+      "name": "KU Circular Road",
+      "lat": 24.9392152,
+      "lon": 67.113676,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302942",
+      "name": null,
+      "lat": 24.9383396,
+      "lon": 67.1143305,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302946",
+      "name": null,
+      "lat": 24.9372788,
+      "lon": 67.1146014,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594302949",
+      "name": null,
+      "lat": 24.9374868,
+      "lon": 67.1144445,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594303754",
+      "name": "KU Circular Road",
+      "lat": 24.9391313,
+      "lon": 67.1136009,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1594303755",
+      "name": "KU Circular Road",
+      "lat": 24.9374859,
+      "lon": 67.1110115,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686046",
+      "name": null,
+      "lat": 24.939456,
+      "lon": 67.1215129,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686146",
+      "name": null,
+      "lat": 24.9388552,
+      "lon": 67.1217181,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686149",
+      "name": "Arts Lobby Road",
+      "lat": 24.9375513,
+      "lon": 67.1193126,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686150",
+      "name": null,
+      "lat": 24.9389522,
+      "lon": 67.1216797,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686152",
+      "name": null,
+      "lat": 24.9402704,
+      "lon": 67.1205304,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686153",
+      "name": null,
+      "lat": 24.9380769,
+      "lon": 67.1203622,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686154",
+      "name": "KU Circular Road",
+      "lat": 24.9374205,
+      "lon": 67.1190272,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686157",
+      "name": "KU Circular Road",
+      "lat": 24.937523,
+      "lon": 67.1190796,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686158",
+      "name": null,
+      "lat": 24.9386993,
+      "lon": 67.1216368,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686160",
+      "name": null,
+      "lat": 24.9387725,
+      "lon": 67.1217127,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686161",
+      "name": null,
+      "lat": 24.9396867,
+      "lon": 67.1190458,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686193",
+      "name": "KU Circular Road",
+      "lat": 24.9392408,
+      "lon": 67.1179497,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686194",
+      "name": "KU Circular Road",
+      "lat": 24.9392858,
+      "lon": 67.1180548,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686464",
+      "name": null,
+      "lat": 24.9410267,
+      "lon": 67.1172755,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923686465",
+      "name": "KU Circular Road",
+      "lat": 24.9409364,
+      "lon": 67.1171007,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755539",
+      "name": null,
+      "lat": 24.935171,
+      "lon": 67.1227644,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755540",
+      "name": null,
+      "lat": 24.9350075,
+      "lon": 67.1244486,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755541",
+      "name": null,
+      "lat": 24.9361506,
+      "lon": 67.1199746,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755542",
+      "name": null,
+      "lat": 24.9349878,
+      "lon": 67.1242815,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755543",
+      "name": null,
+      "lat": 24.9356109,
+      "lon": 67.1212134,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755544",
+      "name": null,
+      "lat": 24.934944,
+      "lon": 67.1240133,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755545",
+      "name": null,
+      "lat": 24.9352943,
+      "lon": 67.1250808,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755546",
+      "name": null,
+      "lat": 24.9359144,
+      "lon": 67.1203159,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755547",
+      "name": null,
+      "lat": 24.9350745,
+      "lon": 67.123105,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755548",
+      "name": null,
+      "lat": 24.9360482,
+      "lon": 67.1201401,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755549",
+      "name": "KU Circular Road",
+      "lat": 24.9362701,
+      "lon": 67.1197904,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755550",
+      "name": null,
+      "lat": 24.9349294,
+      "lon": 67.123745,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755551",
+      "name": null,
+      "lat": 24.935168,
+      "lon": 67.1248294,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755552",
+      "name": null,
+      "lat": 24.9349801,
+      "lon": 67.1234377,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755553",
+      "name": null,
+      "lat": 24.9350999,
+      "lon": 67.1246685,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755554",
+      "name": null,
+      "lat": 24.9353541,
+      "lon": 67.1221189,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923755555",
+      "name": null,
+      "lat": 24.9357879,
+      "lon": 67.120589,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923756064",
+      "name": null,
+      "lat": 24.9360288,
+      "lon": 67.1265667,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923756628",
+      "name": null,
+      "lat": 24.9370065,
+      "lon": 67.1259283,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923757536",
+      "name": null,
+      "lat": 24.9361352,
+      "lon": 67.1267929,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923757827",
+      "name": null,
+      "lat": 24.9359959,
+      "lon": 67.1265002,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-1923757831",
+      "name": null,
+      "lat": 24.9369919,
+      "lon": 67.1259337,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-2998600374",
+      "name": null,
+      "lat": 24.9370054,
+      "lon": 67.1259258,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166967723",
+      "name": "KU Circular Road",
+      "lat": 24.9394564,
+      "lon": 67.1141554,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166967724",
+      "name": null,
+      "lat": 24.9405874,
+      "lon": 67.1135306,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166967725",
+      "name": null,
+      "lat": 24.9401042,
+      "lon": 67.1125193,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166967726",
+      "name": null,
+      "lat": 24.9401072,
+      "lon": 67.1124424,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166967727",
+      "name": null,
+      "lat": 24.9403439,
+      "lon": 67.1123048,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166995595",
+      "name": null,
+      "lat": 24.9354875,
+      "lon": 67.1193553,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166995596",
+      "name": null,
+      "lat": 24.9341552,
+      "lon": 67.118801,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166995597",
+      "name": null,
+      "lat": 24.9340447,
+      "lon": 67.1187103,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166995598",
+      "name": null,
+      "lat": 24.9339624,
+      "lon": 67.1185543,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166995599",
+      "name": null,
+      "lat": 24.9336076,
+      "lon": 67.1181772,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166995600",
+      "name": null,
+      "lat": 24.9346385,
+      "lon": 67.1188463,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166995601",
+      "name": null,
+      "lat": 24.9347105,
+      "lon": 67.1188265,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166995602",
+      "name": null,
+      "lat": 24.9347182,
+      "lon": 67.1187755,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166995603",
+      "name": null,
+      "lat": 24.934618,
+      "lon": 67.1186989,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-5166995604",
+      "name": null,
+      "lat": 24.9344509,
+      "lon": 67.1186054,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-6246113502",
+      "name": "KU Circular Road",
+      "lat": 24.9362492,
+      "lon": 67.1196793,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-6444213459",
+      "name": "KU Circular Road",
+      "lat": 24.9349146,
+      "lon": 67.1196962,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-6975392494",
+      "name": "KU Circular Road",
+      "lat": 24.9373794,
+      "lon": 67.1107436,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-6975392495",
+      "name": null,
+      "lat": 24.9357064,
+      "lon": 67.11033,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-6975392496",
+      "name": null,
+      "lat": 24.9361272,
+      "lon": 67.1113063,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-6975392497",
+      "name": null,
+      "lat": 24.9367182,
+      "lon": 67.1109764,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-6975392498",
+      "name": null,
+      "lat": 24.936492,
+      "lon": 67.1111065,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-6975392499",
+      "name": null,
+      "lat": 24.9365465,
+      "lon": 67.1112179,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-6975392500",
+      "name": null,
+      "lat": 24.93616,
+      "lon": 67.1114364,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-6975392501",
+      "name": "KU Circular Road",
+      "lat": 24.9373182,
+      "lon": 67.1107758,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7068429105",
+      "name": null,
+      "lat": 24.9350788,
+      "lon": 67.1246183,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7068429106",
+      "name": null,
+      "lat": 24.9353866,
+      "lon": 67.1244425,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7068429107",
+      "name": null,
+      "lat": 24.9363911,
+      "lon": 67.123894,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7068429108",
+      "name": null,
+      "lat": 24.9366276,
+      "lon": 67.1242165,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7068429109",
+      "name": null,
+      "lat": 24.9367875,
+      "lon": 67.1245102,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7068429110",
+      "name": null,
+      "lat": 24.9354568,
+      "lon": 67.1254095,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7068429111",
+      "name": null,
+      "lat": 24.9367827,
+      "lon": 67.1245953,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7228184391",
+      "name": null,
+      "lat": 24.933706,
+      "lon": 67.1247187,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7228184392",
+      "name": null,
+      "lat": 24.9345597,
+      "lon": 67.1242359,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7228184393",
+      "name": null,
+      "lat": 24.9334676,
+      "lon": 67.1242467,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7228184394",
+      "name": null,
+      "lat": 24.9340902,
+      "lon": 67.1238738,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7228184395",
+      "name": null,
+      "lat": 24.9347056,
+      "lon": 67.1235278,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7514668231",
+      "name": null,
+      "lat": 24.9381033,
+      "lon": 67.1156824,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7514668232",
+      "name": null,
+      "lat": 24.9377604,
+      "lon": 67.1166882,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7514668233",
+      "name": "KU Circular Road",
+      "lat": 24.9385313,
+      "lon": 67.1183585,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114120",
+      "name": null,
+      "lat": 24.9396046,
+      "lon": 67.1140693,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114127",
+      "name": null,
+      "lat": 24.9422158,
+      "lon": 67.1150058,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114129",
+      "name": null,
+      "lat": 24.9425423,
+      "lon": 67.1144868,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114132",
+      "name": null,
+      "lat": 24.9425048,
+      "lon": 67.1143567,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114133",
+      "name": null,
+      "lat": 24.9423765,
+      "lon": 67.1149099,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114134",
+      "name": null,
+      "lat": 24.9424957,
+      "lon": 67.1148375,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114135",
+      "name": null,
+      "lat": 24.9425443,
+      "lon": 67.1147865,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114136",
+      "name": null,
+      "lat": 24.9425674,
+      "lon": 67.1147167,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114137",
+      "name": null,
+      "lat": 24.9425711,
+      "lon": 67.1146443,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114138",
+      "name": null,
+      "lat": 24.9425613,
+      "lon": 67.1145799,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114139",
+      "name": null,
+      "lat": 24.9423214,
+      "lon": 67.1138397,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114140",
+      "name": null,
+      "lat": 24.9416542,
+      "lon": 67.1142045,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114141",
+      "name": null,
+      "lat": 24.9420728,
+      "lon": 67.1150782,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114142",
+      "name": null,
+      "lat": 24.9405352,
+      "lon": 67.1159374,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114143",
+      "name": null,
+      "lat": 24.940302,
+      "lon": 67.1154544,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7517114144",
+      "name": "KU Circular Road",
+      "lat": 24.940157,
+      "lon": 67.115548,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023358",
+      "name": "Arts Lobby Road",
+      "lat": 24.9375752,
+      "lon": 67.1193474,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023359",
+      "name": "Arts Lobby Road",
+      "lat": 24.9375707,
+      "lon": 67.1193221,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023360",
+      "name": "Arts Lobby Road",
+      "lat": 24.9375634,
+      "lon": 67.1192638,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023361",
+      "name": "Arts Lobby Road",
+      "lat": 24.9375159,
+      "lon": 67.1190998,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023362",
+      "name": "KU Circular Road",
+      "lat": 24.937465,
+      "lon": 67.1190025,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023363",
+      "name": null,
+      "lat": 24.9374859,
+      "lon": 67.1190067,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023364",
+      "name": null,
+      "lat": 24.9375037,
+      "lon": 67.119018,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023365",
+      "name": null,
+      "lat": 24.9375235,
+      "lon": 67.119057,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023366",
+      "name": null,
+      "lat": 24.9375086,
+      "lon": 67.1191104,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023367",
+      "name": null,
+      "lat": 24.9374652,
+      "lon": 67.1191308,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023368",
+      "name": "KU Circular Road",
+      "lat": 24.9374402,
+      "lon": 67.1191237,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023369",
+      "name": null,
+      "lat": 24.9374271,
+      "lon": 67.1191142,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023370",
+      "name": null,
+      "lat": 24.9374082,
+      "lon": 67.1190623,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023371",
+      "name": null,
+      "lat": 24.9374121,
+      "lon": 67.1190436,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023372",
+      "name": null,
+      "lat": 24.9374889,
+      "lon": 67.1191257,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023373",
+      "name": null,
+      "lat": 24.9374481,
+      "lon": 67.1190055,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023374",
+      "name": "KU Circular Road",
+      "lat": 24.9374029,
+      "lon": 67.1191506,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792023375",
+      "name": "Arts Lobby Road",
+      "lat": 24.937501,
+      "lon": 67.1192377,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792048159",
+      "name": null,
+      "lat": 24.9374161,
+      "lon": 67.1190993,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792048160",
+      "name": "Arts Lobby Road",
+      "lat": 24.9374532,
+      "lon": 67.1191292,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792048161",
+      "name": null,
+      "lat": 24.9374773,
+      "lon": 67.1191296,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7792048162",
+      "name": null,
+      "lat": 24.9374995,
+      "lon": 67.1191192,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7793638263",
+      "name": null,
+      "lat": 24.9374096,
+      "lon": 67.1190815,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7793638264",
+      "name": null,
+      "lat": 24.9375167,
+      "lon": 67.1190355,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7793638265",
+      "name": null,
+      "lat": 24.9374351,
+      "lon": 67.1190117,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7811484461",
+      "name": null,
+      "lat": 24.9346667,
+      "lon": 67.1260142,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7811484462",
+      "name": null,
+      "lat": 24.9348953,
+      "lon": 67.1260035,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7811484463",
+      "name": null,
+      "lat": 24.9349975,
+      "lon": 67.1259874,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7811484464",
+      "name": null,
+      "lat": 24.935586,
+      "lon": 67.1256709,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7811484465",
+      "name": null,
+      "lat": 24.9344526,
+      "lon": 67.1256012,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7811484466",
+      "name": null,
+      "lat": 24.9364318,
+      "lon": 67.1238839,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7811484467",
+      "name": null,
+      "lat": 24.9364634,
+      "lon": 67.1238946,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7811484468",
+      "name": null,
+      "lat": 24.9364878,
+      "lon": 67.1239181,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7811484469",
+      "name": null,
+      "lat": 24.9367936,
+      "lon": 67.1245719,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-7811484470",
+      "name": null,
+      "lat": 24.9367954,
+      "lon": 67.1245437,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600152",
+      "name": null,
+      "lat": 24.9405559,
+      "lon": 67.1153319,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600153",
+      "name": null,
+      "lat": 24.9401379,
+      "lon": 67.1144677,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600154",
+      "name": null,
+      "lat": 24.9398808,
+      "lon": 67.1146178,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600155",
+      "name": null,
+      "lat": 24.9403121,
+      "lon": 67.1154754,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600156",
+      "name": null,
+      "lat": 24.9404251,
+      "lon": 67.1150614,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600157",
+      "name": null,
+      "lat": 24.9403468,
+      "lon": 67.1151081,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600158",
+      "name": null,
+      "lat": 24.9402124,
+      "lon": 67.1148349,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600159",
+      "name": null,
+      "lat": 24.9400564,
+      "lon": 67.1145153,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600160",
+      "name": null,
+      "lat": 24.9402916,
+      "lon": 67.1147855,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600161",
+      "name": null,
+      "lat": 24.940769,
+      "lon": 67.1152049,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600162",
+      "name": null,
+      "lat": 24.9403709,
+      "lon": 67.1143327,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600163",
+      "name": null,
+      "lat": 24.9403596,
+      "lon": 67.1142578,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600164",
+      "name": null,
+      "lat": 24.9406127,
+      "lon": 67.1141106,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600165",
+      "name": null,
+      "lat": 24.9408172,
+      "lon": 67.1145588,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600166",
+      "name": null,
+      "lat": 24.9405466,
+      "lon": 67.1147176,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600191",
+      "name": null,
+      "lat": 24.9419006,
+      "lon": 67.1126534,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600192",
+      "name": null,
+      "lat": 24.9414292,
+      "lon": 67.1116741,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-8143600193",
+      "name": null,
+      "lat": 24.9419669,
+      "lon": 67.1128404,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035135",
+      "name": null,
+      "lat": 24.9342946,
+      "lon": 67.1168827,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035136",
+      "name": null,
+      "lat": 24.9342873,
+      "lon": 67.1168102,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035137",
+      "name": null,
+      "lat": 24.9348211,
+      "lon": 67.1163878,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035138",
+      "name": null,
+      "lat": 24.9351178,
+      "lon": 67.116196,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035139",
+      "name": null,
+      "lat": 24.9353513,
+      "lon": 67.1158487,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035140",
+      "name": null,
+      "lat": 24.9357162,
+      "lon": 67.1155214,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035141",
+      "name": null,
+      "lat": 24.9358803,
+      "lon": 67.1154316,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035142",
+      "name": null,
+      "lat": 24.9365748,
+      "lon": 67.1153862,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035143",
+      "name": null,
+      "lat": 24.9370429,
+      "lon": 67.1150199,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035144",
+      "name": null,
+      "lat": 24.9376546,
+      "lon": 67.1143681,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9199035145",
+      "name": null,
+      "lat": 24.9385144,
+      "lon": 67.1142702,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947805",
+      "name": null,
+      "lat": 24.9382894,
+      "lon": 67.1200222,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947806",
+      "name": null,
+      "lat": 24.9383563,
+      "lon": 67.1201643,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947807",
+      "name": null,
+      "lat": 24.9383538,
+      "lon": 67.1201885,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947808",
+      "name": null,
+      "lat": 24.9383368,
+      "lon": 67.1202113,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947809",
+      "name": null,
+      "lat": 24.9382055,
+      "lon": 67.1198237,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947810",
+      "name": null,
+      "lat": 24.9381252,
+      "lon": 67.1196802,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947811",
+      "name": null,
+      "lat": 24.9380997,
+      "lon": 67.1196628,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947812",
+      "name": null,
+      "lat": 24.9380741,
+      "lon": 67.1196641,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947813",
+      "name": null,
+      "lat": 24.937805,
+      "lon": 67.119818,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947814",
+      "name": null,
+      "lat": 24.9390835,
+      "lon": 67.1198237,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599947815",
+      "name": null,
+      "lat": 24.9398615,
+      "lon": 67.1194989,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998592",
+      "name": null,
+      "lat": 24.9390956,
+      "lon": 67.1216919,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998593",
+      "name": null,
+      "lat": 24.937291,
+      "lon": 67.1218944,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998594",
+      "name": null,
+      "lat": 24.9374539,
+      "lon": 67.122184,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998595",
+      "name": null,
+      "lat": 24.9375391,
+      "lon": 67.122471,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998596",
+      "name": null,
+      "lat": 24.9376437,
+      "lon": 67.1226588,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998597",
+      "name": null,
+      "lat": 24.9377069,
+      "lon": 67.1227205,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998598",
+      "name": null,
+      "lat": 24.9377701,
+      "lon": 67.1227151,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998599",
+      "name": null,
+      "lat": 24.937848,
+      "lon": 67.1226588,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998600",
+      "name": null,
+      "lat": 24.9380474,
+      "lon": 67.122471,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998601",
+      "name": null,
+      "lat": 24.93858,
+      "lon": 67.1219963,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998602",
+      "name": null,
+      "lat": 24.9387308,
+      "lon": 67.1218917,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998603",
+      "name": null,
+      "lat": 24.9388986,
+      "lon": 67.1218488,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998604",
+      "name": null,
+      "lat": 24.9390227,
+      "lon": 67.1217696,
+      "kind": "junction"
+    },
+    {
+      "id": "osm-9599998605",
+      "name": null,
+      "lat": 24.9391302,
+      "lon": 67.1216072,
+      "kind": "junction"
+    }
+  ],
+  "edges": [
+    {
+      "from": "osm-11244288260",
+      "to": "osm-11244288269",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-11244288260",
+      "to": "osm-5166967724",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-9599998600",
+      "to": "osm-9599998601",
+      "distance": 76.1
+    },
+    {
+      "from": "osm-9599998599",
+      "to": "osm-9599998600",
+      "distance": 29.2
+    },
+    {
+      "from": "osm-11244288150",
+      "to": "osm-11244288152",
+      "distance": 112.5
+    },
+    {
+      "from": "osm-11244288205",
+      "to": "osm-8143600157",
+      "distance": 14.8
+    },
+    {
+      "from": "osm-8143600156",
+      "to": "osm-8143600157",
+      "distance": 9.9
+    },
+    {
+      "from": "osm-11987941170",
+      "to": "osm-11987941171",
+      "distance": 7.8
+    },
+    {
+      "from": "osm-11987941171",
+      "to": "osm-11987941176",
+      "distance": 9.5
+    },
+    {
+      "from": "osm-11438962977",
+      "to": "osm-11438962978",
+      "distance": 8.2
+    },
+    {
+      "from": "osm-11438962978",
+      "to": "osm-11438962979",
+      "distance": 5.6
+    },
+    {
+      "from": "osm-7792048159",
+      "to": "osm-7793638263",
+      "distance": 1.9
+    },
+    {
+      "from": "osm-7792023370",
+      "to": "osm-7793638263",
+      "distance": 1.9
+    },
+    {
+      "from": "osm-1594302929",
+      "to": "osm-6975392494",
+      "distance": 71.9
+    },
+    {
+      "from": "osm-12029875254",
+      "to": "osm-6975392494",
+      "distance": 7.5
+    },
+    {
+      "from": "osm-6975392494",
+      "to": "osm-6975392501",
+      "distance": 7.5
+    },
+    {
+      "from": "osm-11438957957",
+      "to": "osm-11438957958",
+      "distance": 3.4
+    },
+    {
+      "from": "osm-11438898199",
+      "to": "osm-11438957957",
+      "distance": 24.8
+    },
+    {
+      "from": "osm-1923755552",
+      "to": "osm-7228184395",
+      "distance": 31.8
+    },
+    {
+      "from": "osm-1923755550",
+      "to": "osm-1923755552",
+      "distance": 31.5
+    },
+    {
+      "from": "osm-1923755547",
+      "to": "osm-1923755552",
+      "distance": 35.2
+    },
+    {
+      "from": "osm-11438962972",
+      "to": "osm-11438962983",
+      "distance": 7.0
+    },
+    {
+      "from": "osm-11438962982",
+      "to": "osm-11438962983",
+      "distance": 6.8
+    },
+    {
+      "from": "osm-1594298358",
+      "to": "osm-5166995595",
+      "distance": 274.4
+    },
+    {
+      "from": "osm-1594298371",
+      "to": "osm-5166995595",
+      "distance": 51.3
+    },
+    {
+      "from": "osm-5166995595",
+      "to": "osm-5166995596",
+      "distance": 158.3
+    },
+    {
+      "from": "osm-6975392497",
+      "to": "osm-6975392498",
+      "distance": 28.4
+    },
+    {
+      "from": "osm-6975392498",
+      "to": "osm-6975392499",
+      "distance": 12.8
+    },
+    {
+      "from": "osm-6975392496",
+      "to": "osm-6975392498",
+      "distance": 45.3
+    },
+    {
+      "from": "osm-8143600158",
+      "to": "osm-8143600159",
+      "distance": 36.6
+    },
+    {
+      "from": "osm-11244288205",
+      "to": "osm-8143600158",
+      "distance": 16.6
+    },
+    {
+      "from": "osm-8143600158",
+      "to": "osm-8143600160",
+      "distance": 10.1
+    },
+    {
+      "from": "osm-1923755546",
+      "to": "osm-1923755555",
+      "distance": 30.9
+    },
+    {
+      "from": "osm-1923755546",
+      "to": "osm-1923755548",
+      "distance": 23.1
+    },
+    {
+      "from": "osm-1594302912",
+      "to": "osm-1923755546",
+      "distance": 43.1
+    },
+    {
+      "from": "osm-11438886200",
+      "to": "osm-11438886201",
+      "distance": 30.5
+    },
+    {
+      "from": "osm-8143600153",
+      "to": "osm-8143600160",
+      "distance": 36.3
+    },
+    {
+      "from": "osm-11244288207",
+      "to": "osm-8143600160",
+      "distance": 16.8
+    },
+    {
+      "from": "osm-11244279422",
+      "to": "osm-11244279423",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244279421",
+      "to": "osm-11244279422",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244288257",
+      "to": "osm-11244288258",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-11244288258",
+      "to": "osm-11244288259",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-1594302930",
+      "to": "osm-1923755549",
+      "distance": 14.8
+    },
+    {
+      "from": "osm-1594302912",
+      "to": "osm-1594302930",
+      "distance": 45.4
+    },
+    {
+      "from": "osm-1594298371",
+      "to": "osm-1594298377",
+      "distance": 44.2
+    },
+    {
+      "from": "osm-1594298357",
+      "to": "osm-1594298371",
+      "distance": 502.1
+    },
+    {
+      "from": "osm-1594298371",
+      "to": "osm-1594302912",
+      "distance": 13.5
+    },
+    {
+      "from": "osm-7517114139",
+      "to": "osm-7517114140",
+      "distance": 82.8
+    },
+    {
+      "from": "osm-7517114140",
+      "to": "osm-7517114141",
+      "distance": 99.6
+    },
+    {
+      "from": "osm-11438962991",
+      "to": "osm-7517114140",
+      "distance": 3.7
+    },
+    {
+      "from": "osm-11244288154",
+      "to": "osm-11244288158",
+      "distance": 55.5
+    },
+    {
+      "from": "osm-11244288158",
+      "to": "osm-11244288263",
+      "distance": 10.4
+    },
+    {
+      "from": "osm-11244288259",
+      "to": "osm-5166967724",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-1923686154",
+      "to": "osm-6246113502",
+      "distance": 145.9
+    },
+    {
+      "from": "osm-1594298377",
+      "to": "osm-6246113502",
+      "distance": 19.7
+    },
+    {
+      "from": "osm-1923755549",
+      "to": "osm-6246113502",
+      "distance": 11.4
+    },
+    {
+      "from": "osm-11438962990",
+      "to": "osm-11438962993",
+      "distance": 14.1
+    },
+    {
+      "from": "osm-11438962990",
+      "to": "osm-11438962992",
+      "distance": 22.8
+    },
+    {
+      "from": "osm-11438962989",
+      "to": "osm-11438962990",
+      "distance": 29.1
+    },
+    {
+      "from": "osm-11438962976",
+      "to": "osm-11438962977",
+      "distance": 8.3
+    },
+    {
+      "from": "osm-7514668232",
+      "to": "osm-7514668233",
+      "distance": 189.0
+    },
+    {
+      "from": "osm-7514668231",
+      "to": "osm-7514668232",
+      "distance": 108.3
+    },
+    {
+      "from": "osm-1923757831",
+      "to": "osm-2998600374",
+      "distance": 1.7
+    },
+    {
+      "from": "osm-1923757827",
+      "to": "osm-1923757831",
+      "distance": 124.6
+    },
+    {
+      "from": "osm-7068429108",
+      "to": "osm-7068429109",
+      "distance": 34.5
+    },
+    {
+      "from": "osm-7068429108",
+      "to": "osm-7811484468",
+      "distance": 33.9
+    },
+    {
+      "from": "osm-1594298386",
+      "to": "osm-6444213459",
+      "distance": 304.9
+    },
+    {
+      "from": "osm-1923756064",
+      "to": "osm-1923757536",
+      "distance": 25.7
+    },
+    {
+      "from": "osm-11438962988",
+      "to": "osm-11438962989",
+      "distance": 3.6
+    },
+    {
+      "from": "osm-12029875253",
+      "to": "osm-1594302934",
+      "distance": 37.7
+    },
+    {
+      "from": "osm-12029875253",
+      "to": "osm-1594302940",
+      "distance": 186.2
+    },
+    {
+      "from": "osm-1594298373",
+      "to": "osm-7514668233",
+      "distance": 101.3
+    },
+    {
+      "from": "osm-1594298373",
+      "to": "osm-1594298381",
+      "distance": 372.8
+    },
+    {
+      "from": "osm-1594298373",
+      "to": "osm-7792023362",
+      "distance": 33.9
+    },
+    {
+      "from": "osm-11244288264",
+      "to": "osm-11244288265",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-11244288263",
+      "to": "osm-11244288264",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-11244288153",
+      "to": "osm-11438962991",
+      "distance": 6.7
+    },
+    {
+      "from": "osm-1594302931",
+      "to": "osm-9199035143",
+      "distance": 22.3
+    },
+    {
+      "from": "osm-1594302935",
+      "to": "osm-9199035143",
+      "distance": 28.3
+    },
+    {
+      "from": "osm-11438962971",
+      "to": "osm-11438962972",
+      "distance": 21.6
+    },
+    {
+      "from": "osm-11438962972",
+      "to": "osm-11438962984",
+      "distance": 0.1
+    },
+    {
+      "from": "osm-5166995596",
+      "to": "osm-5166995597",
+      "distance": 15.3
+    },
+    {
+      "from": "osm-9599947807",
+      "to": "osm-9599947808",
+      "distance": 3.0
+    },
+    {
+      "from": "osm-9599947806",
+      "to": "osm-9599947807",
+      "distance": 2.5
+    },
+    {
+      "from": "osm-1594302915",
+      "to": "osm-1594302937",
+      "distance": 58.0
+    },
+    {
+      "from": "osm-1594302915",
+      "to": "osm-9199035145",
+      "distance": 27.1
+    },
+    {
+      "from": "osm-7792023373",
+      "to": "osm-7793638265",
+      "distance": 1.6
+    },
+    {
+      "from": "osm-7792023362",
+      "to": "osm-7792023373",
+      "distance": 1.9
+    },
+    {
+      "from": "osm-7068429105",
+      "to": "osm-7068429106",
+      "distance": 38.5
+    },
+    {
+      "from": "osm-1923755540",
+      "to": "osm-7068429105",
+      "distance": 18.9
+    },
+    {
+      "from": "osm-1923755553",
+      "to": "osm-7068429105",
+      "distance": 5.6
+    },
+    {
+      "from": "osm-12176451548",
+      "to": "osm-12176451549",
+      "distance": 9.1
+    },
+    {
+      "from": "osm-12176451547",
+      "to": "osm-12176451548",
+      "distance": 7.2
+    },
+    {
+      "from": "osm-11244288261",
+      "to": "osm-11244288269",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-7811484466",
+      "to": "osm-7811484467",
+      "distance": 3.7
+    },
+    {
+      "from": "osm-7811484467",
+      "to": "osm-7811484468",
+      "distance": 3.6
+    },
+    {
+      "from": "osm-9599947805",
+      "to": "osm-9599947806",
+      "distance": 16.1
+    },
+    {
+      "from": "osm-7517114129",
+      "to": "osm-7517114138",
+      "distance": 9.6
+    },
+    {
+      "from": "osm-7517114129",
+      "to": "osm-7517114132",
+      "distance": 13.8
+    },
+    {
+      "from": "osm-7517114137",
+      "to": "osm-7517114138",
+      "distance": 6.6
+    },
+    {
+      "from": "osm-7792023369",
+      "to": "osm-7792048159",
+      "distance": 1.9
+    },
+    {
+      "from": "osm-8143600191",
+      "to": "osm-8143600192",
+      "distance": 111.8
+    },
+    {
+      "from": "osm-5166967727",
+      "to": "osm-8143600192",
+      "distance": 136.4
+    },
+    {
+      "from": "osm-11244279420",
+      "to": "osm-11244279421",
+      "distance": 19.1
+    },
+    {
+      "from": "osm-11244279419",
+      "to": "osm-11244279420",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244288211",
+      "to": "osm-9199035142",
+      "distance": 48.5
+    },
+    {
+      "from": "osm-1594302935",
+      "to": "osm-9199035142",
+      "distance": 36.0
+    },
+    {
+      "from": "osm-1594298381",
+      "to": "osm-9199035142",
+      "distance": 15.5
+    },
+    {
+      "from": "osm-1594302921",
+      "to": "osm-1923686465",
+      "distance": 75.8
+    },
+    {
+      "from": "osm-1923686464",
+      "to": "osm-1923686465",
+      "distance": 20.3
+    },
+    {
+      "from": "osm-1594302919",
+      "to": "osm-1923686465",
+      "distance": 11.3
+    },
+    {
+      "from": "osm-11987941170",
+      "to": "osm-1923686046",
+      "distance": 5.0
+    },
+    {
+      "from": "osm-1923755543",
+      "to": "osm-1923755555",
+      "distance": 66.0
+    },
+    {
+      "from": "osm-11987884168",
+      "to": "osm-11987941175",
+      "distance": 5.9
+    },
+    {
+      "from": "osm-1923686149",
+      "to": "osm-7792023375",
+      "distance": 9.4
+    },
+    {
+      "from": "osm-7792023375",
+      "to": "osm-7792048160",
+      "distance": 12.2
+    },
+    {
+      "from": "osm-1594302942",
+      "to": "osm-9199035145",
+      "distance": 20.4
+    },
+    {
+      "from": "osm-11438962987",
+      "to": "osm-11438962988",
+      "distance": 3.4
+    },
+    {
+      "from": "osm-11438962986",
+      "to": "osm-11438962987",
+      "distance": 2.2
+    },
+    {
+      "from": "osm-12029875252",
+      "to": "osm-1594303755",
+      "distance": 122.8
+    },
+    {
+      "from": "osm-1594303755",
+      "to": "osm-6975392501",
+      "distance": 30.2
+    },
+    {
+      "from": "osm-9599998597",
+      "to": "osm-9599998598",
+      "distance": 7.0
+    },
+    {
+      "from": "osm-9599998598",
+      "to": "osm-9599998599",
+      "distance": 10.4
+    },
+    {
+      "from": "osm-7792023372",
+      "to": "osm-7792048162",
+      "distance": 1.3
+    },
+    {
+      "from": "osm-7792023372",
+      "to": "osm-7792048161",
+      "distance": 1.3
+    },
+    {
+      "from": "osm-9599998603",
+      "to": "osm-9599998604",
+      "distance": 15.9
+    },
+    {
+      "from": "osm-9599998592",
+      "to": "osm-9599998604",
+      "distance": 11.3
+    },
+    {
+      "from": "osm-12176451545",
+      "to": "osm-12176451546",
+      "distance": 7.2
+    },
+    {
+      "from": "osm-12176451546",
+      "to": "osm-12176451547",
+      "distance": 6.6
+    },
+    {
+      "from": "osm-1923686157",
+      "to": "osm-7792023365",
+      "distance": 2.3
+    },
+    {
+      "from": "osm-12197864805",
+      "to": "osm-1923686157",
+      "distance": 174.8
+    },
+    {
+      "from": "osm-1923686157",
+      "to": "osm-7792023361",
+      "distance": 2.2
+    },
+    {
+      "from": "osm-11244279433",
+      "to": "osm-11244279434",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244279432",
+      "to": "osm-11244279433",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244288159",
+      "to": "osm-12176451545",
+      "distance": 6.3
+    },
+    {
+      "from": "osm-1923686149",
+      "to": "osm-7792023358",
+      "distance": 4.4
+    },
+    {
+      "from": "osm-7068429106",
+      "to": "osm-7068429107",
+      "distance": 124.6
+    },
+    {
+      "from": "osm-7068429107",
+      "to": "osm-7811484466",
+      "distance": 4.6
+    },
+    {
+      "from": "osm-11438957966",
+      "to": "osm-7517114142",
+      "distance": 96.2
+    },
+    {
+      "from": "osm-11438957966",
+      "to": "osm-11438957967",
+      "distance": 12.6
+    },
+    {
+      "from": "osm-11438957966",
+      "to": "osm-11438957968",
+      "distance": 15.9
+    },
+    {
+      "from": "osm-1923686152",
+      "to": "osm-9599947815",
+      "distance": 113.5
+    },
+    {
+      "from": "osm-11987941173",
+      "to": "osm-11987941174",
+      "distance": 4.7
+    },
+    {
+      "from": "osm-11987941172",
+      "to": "osm-11987941173",
+      "distance": 4.2
+    },
+    {
+      "from": "osm-11987941169",
+      "to": "osm-1923686046",
+      "distance": 5.8
+    },
+    {
+      "from": "osm-11987884168",
+      "to": "osm-11987941169",
+      "distance": 5.9
+    },
+    {
+      "from": "osm-12029875252",
+      "to": "osm-1594303754",
+      "distance": 196.0
+    },
+    {
+      "from": "osm-1594298383",
+      "to": "osm-9199035141",
+      "distance": 18.1
+    },
+    {
+      "from": "osm-1594298381",
+      "to": "osm-1594298383",
+      "distance": 44.1
+    },
+    {
+      "from": "osm-1923755542",
+      "to": "osm-1923755544",
+      "distance": 27.5
+    },
+    {
+      "from": "osm-1923755540",
+      "to": "osm-1923755542",
+      "distance": 17.0
+    },
+    {
+      "from": "osm-11438957963",
+      "to": "osm-11438962980",
+      "distance": 3.1
+    },
+    {
+      "from": "osm-11438962979",
+      "to": "osm-11438962980",
+      "distance": 4.1
+    },
+    {
+      "from": "osm-1923686153",
+      "to": "osm-9599947813",
+      "distance": 62.6
+    },
+    {
+      "from": "osm-9599947812",
+      "to": "osm-9599947813",
+      "distance": 33.7
+    },
+    {
+      "from": "osm-7792023358",
+      "to": "osm-9599947813",
+      "distance": 53.9
+    },
+    {
+      "from": "osm-1923756628",
+      "to": "osm-2998600374",
+      "distance": 0.3
+    },
+    {
+      "from": "osm-11438898198",
+      "to": "osm-7517114142",
+      "distance": 29.0
+    },
+    {
+      "from": "osm-1594302931",
+      "to": "osm-1594302946",
+      "distance": 27.4
+    },
+    {
+      "from": "osm-8143600152",
+      "to": "osm-8143600156",
+      "distance": 30.9
+    },
+    {
+      "from": "osm-8143600152",
+      "to": "osm-8143600155",
+      "distance": 30.7
+    },
+    {
+      "from": "osm-8143600152",
+      "to": "osm-8143600161",
+      "distance": 26.9
+    },
+    {
+      "from": "osm-7517114135",
+      "to": "osm-7517114136",
+      "distance": 7.5
+    },
+    {
+      "from": "osm-7517114136",
+      "to": "osm-7517114137",
+      "distance": 7.3
+    },
+    {
+      "from": "osm-1923755541",
+      "to": "osm-1923755549",
+      "distance": 22.8
+    },
+    {
+      "from": "osm-1923755549",
+      "to": "osm-7792023374",
+      "distance": 141.5
+    },
+    {
+      "from": "osm-1594298356",
+      "to": "osm-6444213459",
+      "distance": 67.8
+    },
+    {
+      "from": "osm-1594298356",
+      "to": "osm-1594302912",
+      "distance": 28.0
+    },
+    {
+      "from": "osm-9599998601",
+      "to": "osm-9599998602",
+      "distance": 19.8
+    },
+    {
+      "from": "osm-1594302921",
+      "to": "osm-1923686194",
+      "distance": 131.4
+    },
+    {
+      "from": "osm-12197864806",
+      "to": "osm-7514668233",
+      "distance": 42.0
+    },
+    {
+      "from": "osm-7792023365",
+      "to": "osm-7793638264",
+      "distance": 2.3
+    },
+    {
+      "from": "osm-7792023370",
+      "to": "osm-7792023371",
+      "distance": 1.9
+    },
+    {
+      "from": "osm-11244288147",
+      "to": "osm-11244288148",
+      "distance": 42.3
+    },
+    {
+      "from": "osm-11244288148",
+      "to": "osm-1923755543",
+      "distance": 27.9
+    },
+    {
+      "from": "osm-7792023360",
+      "to": "osm-7792023361",
+      "distance": 17.4
+    },
+    {
+      "from": "osm-7792023361",
+      "to": "osm-7792023366",
+      "distance": 1.3
+    },
+    {
+      "from": "osm-1923755539",
+      "to": "osm-1923755547",
+      "distance": 36.0
+    },
+    {
+      "from": "osm-1923755539",
+      "to": "osm-1923755554",
+      "distance": 68.2
+    },
+    {
+      "from": "osm-11244288265",
+      "to": "osm-11244288266",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-1594302941",
+      "to": "osm-1594303754",
+      "distance": 12.0
+    },
+    {
+      "from": "osm-1594302941",
+      "to": "osm-5166967723",
+      "distance": 55.3
+    },
+    {
+      "from": "osm-1594302940",
+      "to": "osm-1594302941",
+      "distance": 22.6
+    },
+    {
+      "from": "osm-5166995597",
+      "to": "osm-5166995598",
+      "distance": 18.2
+    },
+    {
+      "from": "osm-5166995598",
+      "to": "osm-5166995599",
+      "distance": 54.8
+    },
+    {
+      "from": "osm-1594302946",
+      "to": "osm-1594302949",
+      "distance": 28.0
+    },
+    {
+      "from": "osm-6975392499",
+      "to": "osm-6975392501",
+      "distance": 96.7
+    },
+    {
+      "from": "osm-7792023368",
+      "to": "osm-7792023374",
+      "distance": 5.0
+    },
+    {
+      "from": "osm-7792023368",
+      "to": "osm-7792048160",
+      "distance": 1.5
+    },
+    {
+      "from": "osm-7792023368",
+      "to": "osm-7792023369",
+      "distance": 1.7
+    },
+    {
+      "from": "osm-11244288207",
+      "to": "osm-8143600156",
+      "distance": 14.7
+    },
+    {
+      "from": "osm-7517114143",
+      "to": "osm-7517114144",
+      "distance": 18.7
+    },
+    {
+      "from": "osm-11244288206",
+      "to": "osm-7517114143",
+      "distance": 43.2
+    },
+    {
+      "from": "osm-7517114143",
+      "to": "osm-8143600155",
+      "distance": 2.4
+    },
+    {
+      "from": "osm-7792023359",
+      "to": "osm-7792023360",
+      "distance": 5.9
+    },
+    {
+      "from": "osm-11244288266",
+      "to": "osm-11244288267",
+      "distance": 2.2
+    },
+    {
+      "from": "osm-11244288267",
+      "to": "osm-11244288268",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-7792023364",
+      "to": "osm-7793638264",
+      "distance": 2.3
+    },
+    {
+      "from": "osm-11244279419",
+      "to": "osm-11244288141",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-12029875254",
+      "to": "osm-1594302938",
+      "distance": 10.5
+    },
+    {
+      "from": "osm-11987941172",
+      "to": "osm-1923686046",
+      "distance": 10.6
+    },
+    {
+      "from": "osm-7792023367",
+      "to": "osm-7792048161",
+      "distance": 1.4
+    },
+    {
+      "from": "osm-9599947810",
+      "to": "osm-9599947811",
+      "distance": 3.3
+    },
+    {
+      "from": "osm-9599947811",
+      "to": "osm-9599947812",
+      "distance": 2.8
+    },
+    {
+      "from": "osm-7068429110",
+      "to": "osm-7068429111",
+      "distance": 168.7
+    },
+    {
+      "from": "osm-7068429110",
+      "to": "osm-7811484464",
+      "distance": 30.0
+    },
+    {
+      "from": "osm-1923755545",
+      "to": "osm-7068429110",
+      "distance": 37.7
+    },
+    {
+      "from": "osm-1594298379",
+      "to": "osm-9199035137",
+      "distance": 66.4
+    },
+    {
+      "from": "osm-9199035137",
+      "to": "osm-9199035138",
+      "distance": 38.2
+    },
+    {
+      "from": "osm-11244288149",
+      "to": "osm-1594302919",
+      "distance": 57.9
+    },
+    {
+      "from": "osm-1594298384",
+      "to": "osm-1594302919",
+      "distance": 99.1
+    },
+    {
+      "from": "osm-1594302919",
+      "to": "osm-7517114144",
+      "distance": 167.7
+    },
+    {
+      "from": "osm-11438898198",
+      "to": "osm-8143600155",
+      "distance": 23.7
+    },
+    {
+      "from": "osm-11438898198",
+      "to": "osm-11438898199",
+      "distance": 56.9
+    },
+    {
+      "from": "osm-11244288140",
+      "to": "osm-11244288141",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-5166995597",
+      "to": "osm-5166995600",
+      "distance": 67.4
+    },
+    {
+      "from": "osm-11244279427",
+      "to": "osm-11244279428",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244279426",
+      "to": "osm-11244279427",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-5166967726",
+      "to": "osm-5166967727",
+      "distance": 29.8
+    },
+    {
+      "from": "osm-7517114134",
+      "to": "osm-7517114135",
+      "distance": 7.5
+    },
+    {
+      "from": "osm-11244279430",
+      "to": "osm-11244288142",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244279430",
+      "to": "osm-11244279431",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244279428",
+      "to": "osm-11244279429",
+      "distance": 19.1
+    },
+    {
+      "from": "osm-11244288155",
+      "to": "osm-11438886201",
+      "distance": 6.3
+    },
+    {
+      "from": "osm-11244288155",
+      "to": "osm-11438957961",
+      "distance": 35.4
+    },
+    {
+      "from": "osm-11244288155",
+      "to": "osm-11438962993",
+      "distance": 7.0
+    },
+    {
+      "from": "osm-11244288156",
+      "to": "osm-11438886201",
+      "distance": 66.7
+    },
+    {
+      "from": "osm-7228184391",
+      "to": "osm-7228184392",
+      "distance": 106.7
+    },
+    {
+      "from": "osm-12176451549",
+      "to": "osm-12176451550",
+      "distance": 8.4
+    },
+    {
+      "from": "osm-12176451550",
+      "to": "osm-12176451551",
+      "distance": 10.0
+    },
+    {
+      "from": "osm-7068429111",
+      "to": "osm-7811484469",
+      "distance": 2.7
+    },
+    {
+      "from": "osm-11438957958",
+      "to": "osm-11438957959",
+      "distance": 2.9
+    },
+    {
+      "from": "osm-11438957959",
+      "to": "osm-11438962969",
+      "distance": 16.4
+    },
+    {
+      "from": "osm-1923755544",
+      "to": "osm-7228184392",
+      "distance": 48.3
+    },
+    {
+      "from": "osm-11244288139",
+      "to": "osm-11244288140",
+      "distance": 19.1
+    },
+    {
+      "from": "osm-11244288138",
+      "to": "osm-11244288139",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244288137",
+      "to": "osm-11244288138",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-9599998596",
+      "to": "osm-9599998597",
+      "distance": 9.4
+    },
+    {
+      "from": "osm-7792023366",
+      "to": "osm-7792048162",
+      "distance": 1.3
+    },
+    {
+      "from": "osm-11438957960",
+      "to": "osm-11438962969",
+      "distance": 7.6
+    },
+    {
+      "from": "osm-11438957967",
+      "to": "osm-11438962969",
+      "distance": 4.8
+    },
+    {
+      "from": "osm-11244288150",
+      "to": "osm-11244288151",
+      "distance": 27.3
+    },
+    {
+      "from": "osm-11244288153",
+      "to": "osm-11438962992",
+      "distance": 18.2
+    },
+    {
+      "from": "osm-9599947814",
+      "to": "osm-9599947815",
+      "distance": 92.5
+    },
+    {
+      "from": "osm-11438962973",
+      "to": "osm-11438962974",
+      "distance": 4.5
+    },
+    {
+      "from": "osm-11438962974",
+      "to": "osm-11438962975",
+      "distance": 6.8
+    },
+    {
+      "from": "osm-9199035140",
+      "to": "osm-9199035141",
+      "distance": 20.4
+    },
+    {
+      "from": "osm-1594298367",
+      "to": "osm-9199035140",
+      "distance": 29.1
+    },
+    {
+      "from": "osm-7228184393",
+      "to": "osm-7228184394",
+      "distance": 78.8
+    },
+    {
+      "from": "osm-7228184394",
+      "to": "osm-7228184395",
+      "distance": 76.8
+    },
+    {
+      "from": "osm-11244288149",
+      "to": "osm-11244288150",
+      "distance": 21.3
+    },
+    {
+      "from": "osm-12197864806",
+      "to": "osm-1923686193",
+      "distance": 47.0
+    },
+    {
+      "from": "osm-1594298384",
+      "to": "osm-1923686193",
+      "distance": 107.5
+    },
+    {
+      "from": "osm-1923686193",
+      "to": "osm-1923686194",
+      "distance": 11.7
+    },
+    {
+      "from": "osm-1594298369",
+      "to": "osm-9199035138",
+      "distance": 16.6
+    },
+    {
+      "from": "osm-11438962970",
+      "to": "osm-11438962971",
+      "distance": 11.6
+    },
+    {
+      "from": "osm-11244288257",
+      "to": "osm-7517114120",
+      "distance": 117.9
+    },
+    {
+      "from": "osm-5166967723",
+      "to": "osm-7517114120",
+      "distance": 18.6
+    },
+    {
+      "from": "osm-7517114120",
+      "to": "osm-8143600154",
+      "distance": 63.3
+    },
+    {
+      "from": "osm-6975392499",
+      "to": "osm-6975392500",
+      "distance": 48.3
+    },
+    {
+      "from": "osm-7068429109",
+      "to": "osm-7811484470",
+      "distance": 3.5
+    },
+    {
+      "from": "osm-1923686158",
+      "to": "osm-1923686160",
+      "distance": 11.2
+    },
+    {
+      "from": "osm-1923686146",
+      "to": "osm-1923686160",
+      "distance": 9.2
+    },
+    {
+      "from": "osm-5166967725",
+      "to": "osm-5166967726",
+      "distance": 7.8
+    },
+    {
+      "from": "osm-5166967724",
+      "to": "osm-5166967725",
+      "distance": 115.3
+    },
+    {
+      "from": "osm-11244288153",
+      "to": "osm-11244288154",
+      "distance": 95.9
+    },
+    {
+      "from": "osm-11244288154",
+      "to": "osm-12176451551",
+      "distance": 31.3
+    },
+    {
+      "from": "osm-11438957962",
+      "to": "osm-11438957964",
+      "distance": 10.4
+    },
+    {
+      "from": "osm-11438957961",
+      "to": "osm-11438957964",
+      "distance": 24.5
+    },
+    {
+      "from": "osm-11438957964",
+      "to": "osm-11438957965",
+      "distance": 40.5
+    },
+    {
+      "from": "osm-11438962984",
+      "to": "osm-11438962985",
+      "distance": 22.5
+    },
+    {
+      "from": "osm-7792023367",
+      "to": "osm-7792048160",
+      "distance": 1.3
+    },
+    {
+      "from": "osm-11244279424",
+      "to": "osm-11244279425",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244279425",
+      "to": "osm-11244279426",
+      "distance": 19.1
+    },
+    {
+      "from": "osm-6975392495",
+      "to": "osm-6975392496",
+      "distance": 109.0
+    },
+    {
+      "from": "osm-9599998593",
+      "to": "osm-9599998594",
+      "distance": 34.4
+    },
+    {
+      "from": "osm-11244279436",
+      "to": "osm-11244288137",
+      "distance": 19.1
+    },
+    {
+      "from": "osm-11244279435",
+      "to": "osm-11244279436",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-5166967723",
+      "to": "osm-7517114144",
+      "distance": 160.6
+    },
+    {
+      "from": "osm-8143600163",
+      "to": "osm-8143600164",
+      "distance": 31.8
+    },
+    {
+      "from": "osm-8143600162",
+      "to": "osm-8143600163",
+      "distance": 7.7
+    },
+    {
+      "from": "osm-7792023358",
+      "to": "osm-7792023359",
+      "distance": 2.6
+    },
+    {
+      "from": "osm-1923686154",
+      "to": "osm-7793638265",
+      "distance": 2.3
+    },
+    {
+      "from": "osm-1923686154",
+      "to": "osm-7792023371",
+      "distance": 1.9
+    },
+    {
+      "from": "osm-1923686161",
+      "to": "osm-9599947815",
+      "distance": 49.6
+    },
+    {
+      "from": "osm-11244288207",
+      "to": "osm-11244288208",
+      "distance": 28.0
+    },
+    {
+      "from": "osm-11244288208",
+      "to": "osm-11438957965",
+      "distance": 6.4
+    },
+    {
+      "from": "osm-11244288208",
+      "to": "osm-8143600166",
+      "distance": 10.3
+    },
+    {
+      "from": "osm-1923686161",
+      "to": "osm-1923686194",
+      "distance": 109.4
+    },
+    {
+      "from": "osm-11244288205",
+      "to": "osm-11244288206",
+      "distance": 21.5
+    },
+    {
+      "from": "osm-11244288160",
+      "to": "osm-11244288261",
+      "distance": 24.6
+    },
+    {
+      "from": "osm-11244288261",
+      "to": "osm-11244288262",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-11244279429",
+      "to": "osm-11244288142",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-9599947809",
+      "to": "osm-9599947810",
+      "distance": 17.0
+    },
+    {
+      "from": "osm-5166995603",
+      "to": "osm-5166995604",
+      "distance": 20.8
+    },
+    {
+      "from": "osm-5166995602",
+      "to": "osm-5166995603",
+      "distance": 13.6
+    },
+    {
+      "from": "osm-11438962981",
+      "to": "osm-11438962982",
+      "distance": 5.1
+    },
+    {
+      "from": "osm-11244279423",
+      "to": "osm-11244279424",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-11244288206",
+      "to": "osm-8143600154",
+      "distance": 53.2
+    },
+    {
+      "from": "osm-11438886202",
+      "to": "osm-8143600164",
+      "distance": 43.1
+    },
+    {
+      "from": "osm-7811484469",
+      "to": "osm-7811484470",
+      "distance": 2.9
+    },
+    {
+      "from": "osm-9599998602",
+      "to": "osm-9599998603",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-1923686150",
+      "to": "osm-9599998605",
+      "distance": 21.1
+    },
+    {
+      "from": "osm-1923686146",
+      "to": "osm-1923686150",
+      "distance": 11.5
+    },
+    {
+      "from": "osm-11438962973",
+      "to": "osm-11438962993",
+      "distance": 1.3
+    },
+    {
+      "from": "osm-11438957962",
+      "to": "osm-11438957963",
+      "distance": 6.0
+    },
+    {
+      "from": "osm-11438957963",
+      "to": "osm-11438962981",
+      "distance": 3.0
+    },
+    {
+      "from": "osm-7517114132",
+      "to": "osm-7517114139",
+      "distance": 56.0
+    },
+    {
+      "from": "osm-11244279435",
+      "to": "osm-1594298384",
+      "distance": 31.9
+    },
+    {
+      "from": "osm-8143600191",
+      "to": "osm-8143600193",
+      "distance": 20.2
+    },
+    {
+      "from": "osm-11244288255",
+      "to": "osm-11244288268",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-11244288255",
+      "to": "osm-11244288256",
+      "distance": 2.2
+    },
+    {
+      "from": "osm-1594302934",
+      "to": "osm-1594302938",
+      "distance": 96.0
+    },
+    {
+      "from": "osm-1594298367",
+      "to": "osm-9199035139",
+      "distance": 23.5
+    },
+    {
+      "from": "osm-11244288156",
+      "to": "osm-11244288157",
+      "distance": 5.1
+    },
+    {
+      "from": "osm-11438957960",
+      "to": "osm-11438962970",
+      "distance": 26.1
+    },
+    {
+      "from": "osm-11438957962",
+      "to": "osm-11438962970",
+      "distance": 33.5
+    },
+    {
+      "from": "osm-11244288159",
+      "to": "osm-11244288160",
+      "distance": 35.9
+    },
+    {
+      "from": "osm-11244279431",
+      "to": "osm-11244279432",
+      "distance": 19.1
+    },
+    {
+      "from": "osm-1923686153",
+      "to": "osm-9599947808",
+      "distance": 32.7
+    },
+    {
+      "from": "osm-1923755551",
+      "to": "osm-1923755553",
+      "distance": 17.9
+    },
+    {
+      "from": "osm-1923755545",
+      "to": "osm-1923755551",
+      "distance": 29.0
+    },
+    {
+      "from": "osm-12197864805",
+      "to": "osm-12197864806",
+      "distance": 11.6
+    },
+    {
+      "from": "osm-12197864805",
+      "to": "osm-1923686194",
+      "distance": 46.7
+    },
+    {
+      "from": "osm-11438962985",
+      "to": "osm-11438962986",
+      "distance": 2.8
+    },
+    {
+      "from": "osm-11244288256",
+      "to": "osm-11244288257",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-9599998594",
+      "to": "osm-9599998595",
+      "distance": 30.4
+    },
+    {
+      "from": "osm-9599998595",
+      "to": "osm-9599998596",
+      "distance": 22.2
+    },
+    {
+      "from": "osm-11244288157",
+      "to": "osm-11244288266",
+      "distance": 13.5
+    },
+    {
+      "from": "osm-11244279434",
+      "to": "osm-11244279435",
+      "distance": 19.2
+    },
+    {
+      "from": "osm-1923686153",
+      "to": "osm-1923686158",
+      "distance": 146.0
+    },
+    {
+      "from": "osm-7811484463",
+      "to": "osm-7811484464",
+      "distance": 72.8
+    },
+    {
+      "from": "osm-1923757827",
+      "to": "osm-7811484464",
+      "distance": 95.2
+    },
+    {
+      "from": "osm-1923755544",
+      "to": "osm-1923755550",
+      "distance": 27.1
+    },
+    {
+      "from": "osm-7811484461",
+      "to": "osm-7811484462",
+      "distance": 25.4
+    },
+    {
+      "from": "osm-8143600162",
+      "to": "osm-8143600166",
+      "distance": 43.4
+    },
+    {
+      "from": "osm-8143600165",
+      "to": "osm-8143600166",
+      "distance": 34.1
+    },
+    {
+      "from": "osm-11438962975",
+      "to": "osm-11438962976",
+      "distance": 6.4
+    },
+    {
+      "from": "osm-9199035135",
+      "to": "osm-9199035136",
+      "distance": 7.4
+    },
+    {
+      "from": "osm-1594298379",
+      "to": "osm-9199035136",
+      "distance": 8.2
+    },
+    {
+      "from": "osm-1923755545",
+      "to": "osm-7811484465",
+      "distance": 107.3
+    },
+    {
+      "from": "osm-5166995601",
+      "to": "osm-5166995602",
+      "distance": 5.2
+    },
+    {
+      "from": "osm-7517114133",
+      "to": "osm-7517114134",
+      "distance": 15.1
+    },
+    {
+      "from": "osm-7517114127",
+      "to": "osm-7517114133",
+      "distance": 20.3
+    },
+    {
+      "from": "osm-1594302949",
+      "to": "osm-9199035144",
+      "distance": 20.2
+    },
+    {
+      "from": "osm-1923755543",
+      "to": "osm-1923755554",
+      "distance": 95.7
+    },
+    {
+      "from": "osm-1594298369",
+      "to": "osm-9199035139",
+      "distance": 27.2
+    },
+    {
+      "from": "osm-12176451551",
+      "to": "osm-8143600193",
+      "distance": 64.9
+    },
+    {
+      "from": "osm-9599998592",
+      "to": "osm-9599998605",
+      "distance": 9.4
+    },
+    {
+      "from": "osm-1594302910",
+      "to": "osm-9199035144",
+      "distance": 20.8
+    },
+    {
+      "from": "osm-1594302910",
+      "to": "osm-1594302942",
+      "distance": 55.6
+    },
+    {
+      "from": "osm-11438957965",
+      "to": "osm-8143600161",
+      "distance": 38.3
+    },
+    {
+      "from": "osm-1923756064",
+      "to": "osm-1923757827",
+      "distance": 7.6
+    },
+    {
+      "from": "osm-11438957968",
+      "to": "osm-7517114141",
+      "distance": 79.6
+    },
+    {
+      "from": "osm-11438957967",
+      "to": "osm-11438957968",
+      "distance": 16.2
+    },
+    {
+      "from": "osm-1923755541",
+      "to": "osm-1923755548",
+      "distance": 20.2
+    },
+    {
+      "from": "osm-5166995600",
+      "to": "osm-5166995601",
+      "distance": 8.3
+    },
+    {
+      "from": "osm-7517114127",
+      "to": "osm-7517114141",
+      "distance": 17.5
+    },
+    {
+      "from": "osm-1594298358",
+      "to": "osm-9199035135",
+      "distance": 8.1
+    },
+    {
+      "from": "osm-11438898199",
+      "to": "osm-8143600161",
+      "distance": 23.6
+    },
+    {
+      "from": "osm-11438886202",
+      "to": "osm-8143600165",
+      "distance": 7.5
+    },
+    {
+      "from": "osm-8143600153",
+      "to": "osm-8143600159",
+      "distance": 10.3
+    },
+    {
+      "from": "osm-8143600154",
+      "to": "osm-8143600159",
+      "distance": 22.1
+    },
+    {
+      "from": "osm-11987941174",
+      "to": "osm-9599998605",
+      "distance": 18.8
+    },
+    {
+      "from": "osm-11438886202",
+      "to": "osm-11438957961",
+      "distance": 6.4
+    },
+    {
+      "from": "osm-7792023362",
+      "to": "osm-7792023363",
+      "distance": 2.4
+    },
+    {
+      "from": "osm-7517114139",
+      "to": "osm-8143600193",
+      "distance": 108.2
+    },
+    {
+      "from": "osm-11244288262",
+      "to": "osm-11244288263",
+      "distance": 2.1
+    },
+    {
+      "from": "osm-8143600153",
+      "to": "osm-8143600162",
+      "distance": 29.3
+    },
+    {
+      "from": "osm-7811484462",
+      "to": "osm-7811484463",
+      "distance": 11.5
+    },
+    {
+      "from": "osm-7792023363",
+      "to": "osm-7792023364",
+      "distance": 2.3
+    },
+    {
+      "from": "osm-1594302937",
+      "to": "osm-1594303754",
+      "distance": 12.6
+    },
+    {
+      "from": "office-students-advisor",
+      "to": "osm-9599947806",
+      "distance": 12.3,
+      "access": true
+    },
+    {
+      "from": "office-foreign-students-advisor",
+      "to": "osm-9599947808",
+      "distance": 8.0,
+      "access": true
+    },
+    {
+      "from": "office-sfao",
+      "to": "osm-9599947805",
+      "distance": 36.6,
+      "access": true
+    },
+    {
+      "from": "office-registrar",
+      "to": "osm-9599947806",
+      "distance": 34.7,
+      "access": true
+    },
+    {
+      "from": "office-controller-examinations",
+      "to": "osm-9599947810",
+      "distance": 15.5,
+      "access": true
+    },
+    {
+      "from": "office-semester-examination-cell",
+      "to": "osm-9599947811",
+      "distance": 21.5,
+      "access": true
+    },
+    {
+      "from": "office-library",
+      "to": "osm-11987941176",
+      "distance": 60.5,
+      "access": true
+    },
+    {
+      "from": "office-cs-department",
+      "to": "osm-7517114136",
+      "distance": 346.2,
+      "access": true
+    },
+    {
+      "from": "office-faculty-science-dean",
+      "to": "osm-1923686161",
+      "distance": 46.7,
+      "access": true
+    },
+    {
+      "from": "office-faculty-arts-dean",
+      "to": "osm-7792023358",
+      "distance": 28.3,
+      "access": true
+    },
+    {
+      "from": "office-campus-security",
+      "to": "osm-1594298357",
+      "distance": 5.2,
+      "access": true
+    },
+    {
+      "from": "office-transport-office",
+      "to": "osm-1923686464",
+      "distance": 114.3,
+      "access": true
+    },
+    {
+      "from": "office-hostel-administration",
+      "to": "osm-1923686161",
+      "distance": 62.5,
+      "access": true
+    },
+    {
+      "from": "office-medical-clinic",
+      "to": "osm-1594298373",
+      "distance": 35.5,
+      "access": true
+    },
+    {
+      "from": "office-physical-education",
+      "to": "osm-1594298373",
+      "distance": 78.9,
+      "access": true
+    },
+    {
+      "from": "office-qec",
+      "to": "osm-9599947809",
+      "distance": 16.3,
+      "access": true
+    },
+    {
+      "from": "office-sgcpb",
+      "to": "osm-1923686153",
+      "distance": 4.8,
+      "access": true
+    },
+    {
+      "from": "office-verification-attestation",
+      "to": "osm-9599947806",
+      "distance": 34.7,
+      "access": true
+    },
+    {
+      "from": "office-cafeteria",
+      "to": "osm-9199035142",
+      "distance": 49.0,
+      "access": true
+    },
+    {
+      "from": "office-bank",
+      "to": "osm-9599947815",
+      "distance": 23.7,
+      "access": true
+    },
+    {
+      "from": "landmark-gate-silver-jubilee",
+      "to": "osm-1594298357",
+      "distance": 29.0,
+      "access": true
+    },
+    {
+      "from": "landmark-admin",
+      "to": "osm-9599947805",
+      "distance": 14.2,
+      "access": true
+    },
+    {
+      "from": "landmark-arts-lobby",
+      "to": "osm-9599947813",
+      "distance": 25.8,
+      "access": true
+    },
+    {
+      "from": "landmark-library",
+      "to": "osm-11987941176",
+      "distance": 60.5,
+      "access": true
+    },
+    {
+      "from": "landmark-ubit",
+      "to": "osm-7517114136",
+      "distance": 346.2,
+      "access": true
+    },
+    {
+      "from": "landmark-science",
+      "to": "osm-1923686161",
+      "distance": 46.7,
+      "access": true
+    },
+    {
+      "from": "landmark-pharmacy",
+      "to": "osm-1923686464",
+      "distance": 56.4,
+      "access": true
+    },
+    {
+      "from": "landmark-zoology",
+      "to": "osm-9599947815",
+      "distance": 105.3,
+      "access": true
+    },
+    {
+      "from": "landmark-gym",
+      "to": "osm-1594298373",
+      "distance": 78.9,
+      "access": true
+    },
+    {
+      "from": "landmark-hostel",
+      "to": "osm-1923686161",
+      "distance": 62.5,
+      "access": true
+    },
+    {
+      "from": "landmark-shuttle",
+      "to": "osm-1923686464",
+      "distance": 114.3,
+      "access": true
+    },
+    {
+      "from": "landmark-mosque",
+      "to": "osm-9599947815",
+      "distance": 26.2,
+      "access": true
+    },
+    {
+      "from": "landmark-bank",
+      "to": "osm-9599947815",
+      "distance": 23.7,
+      "access": true
+    },
+    {
+      "from": "landmark-visual-arts",
+      "to": "osm-7514668232",
+      "distance": 44.1,
+      "access": true
+    },
+    {
+      "from": "landmark-microbiology",
+      "to": "osm-1923686161",
+      "distance": 68.0,
+      "access": true
+    },
+    {
+      "from": "landmark-geography",
+      "to": "osm-11987941175",
+      "distance": 151.1,
+      "access": true
+    },
+    {
+      "from": "landmark-mass-comm",
+      "to": "osm-7517114137",
+      "distance": 163.2,
+      "access": true
+    },
+    {
+      "from": "landmark-commerce",
+      "to": "osm-7517114120",
+      "distance": 12.2,
+      "access": true
+    },
+    {
+      "from": "landmark-pharmacy-2",
+      "to": "osm-1923686464",
+      "distance": 56.4,
+      "access": true
+    },
+    {
+      "from": "landmark-football",
+      "to": "osm-9199035138",
+      "distance": 89.1,
+      "access": true
+    }
+  ],
+  "offices": [
+    {
+      "slug": "students-advisor",
+      "name": "Office of the Students' Advisor (OSA)",
+      "shortName": "Students' Advisor",
+      "category": "administrative",
+      "building": "New Administration Building",
+      "room": "Ground Floor",
+      "lat": 24.93845,
+      "lon": 67.1201,
+      "accuracy": "approximate",
+      "requiresVisit": true,
+      "sourcePage": 9
+    },
+    {
+      "slug": "foreign-students-advisor",
+      "name": "Office of the International / Foreign Students' Advisor",
+      "shortName": "Foreign Students' Advisor",
+      "category": "administrative",
+      "building": "New Administration Building",
+      "room": "Ground Floor",
+      "lat": 24.9383,
+      "lon": 67.12028,
+      "accuracy": "approximate",
+      "requiresVisit": true,
+      "sourcePage": 13
+    },
+    {
+      "slug": "sfao",
+      "name": "Students Financial Aid Office (SFAO)",
+      "shortName": "Financial Aid Office",
+      "category": "administrative",
+      "building": "Old Administration Building",
+      "room": "Room 04, Ground Floor",
+      "lat": 24.93855,
+      "lon": 67.1198,
+      "accuracy": "approximate",
+      "requiresVisit": true,
+      "sourcePage": 47
+    },
+    {
+      "slug": "registrar",
+      "name": "Registrar's Office",
+      "shortName": "Registrar",
+      "category": "administrative",
+      "building": "Administration Building",
+      "room": null,
+      "lat": 24.93862,
+      "lon": 67.11998,
+      "accuracy": "approximate",
+      "requiresVisit": false,
+      "sourcePage": 39
+    },
+    {
+      "slug": "controller-examinations",
+      "name": "Controller of Examinations / Examination Section",
+      "shortName": "Examination Section",
+      "category": "administrative",
+      "building": "Administration complex",
+      "room": null,
+      "lat": 24.9382,
+      "lon": 67.11955,
+      "accuracy": "approximate",
+      "requiresVisit": true,
+      "sourcePage": 36
+    },
+    {
+      "slug": "semester-examination-cell",
+      "name": "Semester Examination Cell",
+      "shortName": "Semester Examination Cell",
+      "category": "administrative",
+      "building": "Administration complex",
+      "room": null,
+      "lat": 24.9381,
+      "lon": 67.11945,
+      "accuracy": "approximate",
+      "requiresVisit": true,
+      "sourcePage": 27
+    },
+    {
+      "slug": "library",
+      "name": "Dr. Mahmud Husain Library \u2014 Circulation Section",
+      "shortName": "Dr. Mahmud Husain Library",
+      "category": "service",
+      "building": "Dr. Mahmud Husain Library",
+      "room": "Circulation Section",
+      "lat": 24.9394117,
+      "lon": 67.1207676,
+      "accuracy": "mapped",
+      "requiresVisit": true,
+      "sourcePage": 42
+    },
+    {
+      "slug": "cs-department",
+      "name": "Department of Computer Science (UBIT)",
+      "shortName": "Computer Science (UBIT)",
+      "category": "academic",
+      "building": "Umair Basha Institute of Information Technology (UBIT)",
+      "room": null,
+      "lat": 24.9456162,
+      "lon": 67.115411,
+      "accuracy": "mapped",
+      "requiresVisit": true,
+      "sourcePage": 25
+    },
+    {
+      "slug": "faculty-science-dean",
+      "name": "Dean, Faculty of Science",
+      "shortName": "Faculty of Science Dean",
+      "category": "academic",
+      "building": "Faculty of Science complex",
+      "room": null,
+      "lat": 24.9398,
+      "lon": 67.1186,
+      "accuracy": "approximate",
+      "requiresVisit": true,
+      "sourcePage": 26
+    },
+    {
+      "slug": "faculty-arts-dean",
+      "name": "Dean, Faculty of Arts & Social Sciences",
+      "shortName": "Faculty of Arts Dean",
+      "category": "academic",
+      "building": "Arts Lobby",
+      "room": null,
+      "lat": 24.9375118,
+      "lon": 67.1196195,
+      "accuracy": "mapped",
+      "requiresVisit": true,
+      "sourcePage": 26
+    },
+    {
+      "slug": "campus-security",
+      "name": "Office of Campus & Security Affairs",
+      "shortName": "Campus Security Office",
+      "category": "administrative",
+      "building": "Security Office near Silver Jubilee Gate",
+      "room": null,
+      "lat": 24.93135,
+      "lon": 67.11845,
+      "accuracy": "approximate",
+      "requiresVisit": true,
+      "sourcePage": 53
+    },
+    {
+      "slug": "transport-office",
+      "name": "Transport Office / University Shuttle Depot",
+      "shortName": "Transport Office",
+      "category": "service",
+      "building": "University Shuttle Depot",
+      "room": null,
+      "lat": 24.9415924,
+      "lon": 67.1182217,
+      "accuracy": "mapped",
+      "requiresVisit": true,
+      "sourcePage": 52
+    },
+    {
+      "slug": "hostel-administration",
+      "name": "Girls' Hostel Administration (Aiwan-e-Liaquat)",
+      "shortName": "Girls' Hostel Administration",
+      "category": "service",
+      "building": "Aiwan-e-Liaquat Hostel",
+      "room": "Hostel Administration Office",
+      "lat": 24.9401012,
+      "lon": 67.1186277,
+      "accuracy": "mapped",
+      "requiresVisit": true,
+      "sourcePage": 46
+    },
+    {
+      "slug": "medical-clinic",
+      "name": "University Medical Clinic",
+      "shortName": "Medical Clinic",
+      "category": "service",
+      "building": "Campus clinic",
+      "room": null,
+      "lat": 24.938,
+      "lon": 67.119,
+      "accuracy": "approximate",
+      "requiresVisit": true,
+      "sourcePage": 51
+    },
+    {
+      "slug": "physical-education",
+      "name": "Directorate of Physical Education / Gymnasium",
+      "shortName": "Sports & Gymnasium",
+      "category": "facility",
+      "building": "Gymnasium",
+      "room": null,
+      "lat": 24.9377913,
+      "lon": 67.1180447,
+      "accuracy": "mapped",
+      "requiresVisit": true,
+      "sourcePage": 44
+    },
+    {
+      "slug": "qec",
+      "name": "Quality Enhancement Cell (QEC)",
+      "shortName": "Quality Enhancement Cell",
+      "category": "administrative",
+      "building": "Administration complex",
+      "room": null,
+      "lat": 24.93835,
+      "lon": 67.11985,
+      "accuracy": "approximate",
+      "requiresVisit": false,
+      "sourcePage": 49
+    },
+    {
+      "slug": "sgcpb",
+      "name": "Students' Guidance, Counseling and Placement Bureau",
+      "shortName": "Guidance & Placement Bureau",
+      "category": "service",
+      "building": "Student affairs complex",
+      "room": null,
+      "lat": 24.93805,
+      "lon": 67.1204,
+      "accuracy": "approximate",
+      "requiresVisit": true,
+      "sourcePage": 48
+    },
+    {
+      "slug": "verification-attestation",
+      "name": "Verification & Attestation (Registrar)",
+      "shortName": "Verification & Attestation",
+      "category": "administrative",
+      "building": "Handled by email / university website",
+      "room": null,
+      "lat": 24.93862,
+      "lon": 67.11998,
+      "accuracy": "approximate",
+      "requiresVisit": false,
+      "sourcePage": 25
+    },
+    {
+      "slug": "cafeteria",
+      "name": "Campus Cafeteria",
+      "shortName": "Campus Cafeteria",
+      "category": "facility",
+      "building": "Visual Studies canteen area",
+      "room": null,
+      "lat": 24.9367576,
+      "lon": 67.1158279,
+      "accuracy": "mapped",
+      "requiresVisit": true,
+      "sourcePage": 50
+    },
+    {
+      "slug": "bank",
+      "name": "National Bank of Pakistan \u2014 KU Branch",
+      "shortName": "NBP KU Branch",
+      "category": "service",
+      "building": "Bank building near Arts Lobby",
+      "room": null,
+      "lat": 24.9398086,
+      "lon": 67.1197262,
+      "accuracy": "mapped",
+      "requiresVisit": true,
+      "sourcePage": 42
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "gate-silver-jubilee",
+      "name": "Silver Jubilee Gate (Main Entrance)",
+      "lat": 24.931111,
+      "lon": 67.118333,
+      "kind": "entrance"
+    },
+    {
+      "id": "landmark-admin",
+      "name": "Administration Block",
+      "lat": 24.9384159,
+      "lon": 67.1200377,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-arts-lobby",
+      "name": "Arts Lobby",
+      "lat": 24.9377814,
+      "lon": 67.1200725,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-library",
+      "name": "Dr. Mahmud Husain Library",
+      "lat": 24.9394117,
+      "lon": 67.1207676,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-ubit",
+      "name": "UBIT / Computer Science",
+      "lat": 24.9456162,
+      "lon": 67.115411,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-science",
+      "name": "Faculty of Science area",
+      "lat": 24.9398,
+      "lon": 67.1186,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-pharmacy",
+      "name": "Faculty of Pharmacy",
+      "lat": 24.9407753,
+      "lon": 67.1177609,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-zoology",
+      "name": "Department of Zoology",
+      "lat": 24.9408022,
+      "lon": 67.1193758,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-gym",
+      "name": "Gymnasium",
+      "lat": 24.9377913,
+      "lon": 67.1180447,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-hostel",
+      "name": "Aiwan-e-Liaquat Girls Hostel",
+      "lat": 24.9401012,
+      "lon": 67.1186277,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-shuttle",
+      "name": "University Shuttle Depot",
+      "lat": 24.9415924,
+      "lon": 67.1182217,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-mosque",
+      "name": "Jamia Masjid Abu Bakar",
+      "lat": 24.9396493,
+      "lon": 67.1193859,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-bank",
+      "name": "NBP KU Branch",
+      "lat": 24.9398086,
+      "lon": 67.1197262,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-visual-arts",
+      "name": "Department of Visual Studies",
+      "lat": 24.9373786,
+      "lon": 67.1165711,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-microbiology",
+      "name": "Department of Microbiology",
+      "lat": 24.9399155,
+      "lon": 67.1184208,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-geography",
+      "name": "Department of Geography",
+      "lat": 24.9405514,
+      "lon": 67.1226039,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-mass-comm",
+      "name": "Department of Mass Communication",
+      "lat": 24.9440389,
+      "lon": 67.1146536,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-commerce",
+      "name": "Department of Commerce",
+      "lat": 24.9396217,
+      "lon": 67.1139498,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-pharmacy-2",
+      "name": "Faculty of Pharmacy (main block)",
+      "lat": 24.9407753,
+      "lon": 67.1177609,
+      "kind": "landmark"
+    },
+    {
+      "id": "landmark-football",
+      "name": "KU Football Ground",
+      "lat": 24.9355949,
+      "lon": 67.1169061,
+      "kind": "landmark"
+    }
+  ]
+}
