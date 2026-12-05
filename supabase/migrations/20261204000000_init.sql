@@ -220,6 +220,18 @@ revoke all on public.campus_nodes from anon, authenticated;
 revoke all on public.campus_edges from anon, authenticated;
 revoke all on public.campus_buildings from anon, authenticated;
 
+-- Cloud projects do not always inherit Supabase's default table privileges, so
+-- grant the server-only role explicitly. anon/authenticated stay revoked above
+-- and RLS has no policies, so the browser still cannot read these tables.
+grant usage on schema public to service_role;
+grant all privileges on all tables in schema public to service_role;
+grant all privileges on all sequences in schema public to service_role;
+grant execute on all functions in schema public to service_role;
+
+alter default privileges in schema public grant all privileges on tables to service_role;
+alter default privileges in schema public grant all privileges on sequences to service_role;
+alter default privileges in schema public grant execute on functions to service_role;
+
 comment on table public.handbook_chunks is 'Page-scoped handbook passages with 384-d embeddings and generated full-text vectors.';
 comment on table public.offices is 'Curated University of Karachi office/department directory used for navigation decisions.';
 comment on table public.campus_edges is 'Undirected walking graph edges in metres, built from OpenStreetMap.';
