@@ -94,7 +94,19 @@ npm run ingest
 
 ### 4. Optional: enable LLM answers
 
-Set at least one of `AI_API_KEY` or `OPENAI_API_KEY` in `.env.local`. `AI_BASE_URL` can point at OpenAI or any compatible gateway. Restart the dev server.
+Set at least one of `AI_API_KEY` or `OPENAI_API_KEY` in `.env.local`. `AI_BASE_URL` can point at OpenAI or any OpenAI-compatible gateway. Restart the dev server.
+
+Free, no-card options that work with this app:
+
+| Provider | `AI_BASE_URL` | Example `AI_CHAT_MODEL` |
+| --- | --- | --- |
+| Groq | `https://api.groq.com/openai/v1` | `llama-3.3-70b-versatile` |
+| Google Gemini | `https://generativelanguage.googleapis.com/v1beta/openai/` | `gemini-2.5-flash` |
+| OpenRouter | `https://openrouter.ai/api/v1` | `meta-llama/llama-3.3-70b-instruct:free` |
+
+When the LLM answers, the chat shows an **“AI + handbook”** badge; otherwise it shows
+**“Handbook excerpt”** (the deterministic fallback). The API also returns
+`"mode": "llm"` or `"mode": "extractive"`.
 
 If you switch to OpenAI embeddings, set `EMBEDDING_PROVIDER=openai` **before** ingesting — the ingest provider must match the query-time provider.
 
