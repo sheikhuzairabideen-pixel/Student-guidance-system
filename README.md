@@ -101,7 +101,7 @@ Free, no-card options that work with this app:
 | Provider | `AI_BASE_URL` | Example `AI_CHAT_MODEL` |
 | --- | --- | --- |
 | Groq | `https://api.groq.com/openai/v1` | `llama-3.3-70b-versatile` |
-| Google Gemini | `https://generativelanguage.googleapis.com/v1beta/openai/` | `gemini-2.5-flash` |
+| Google Gemini | `https://generativelanguage.googleapis.com/v1beta/openai` | `gemini-3.5-flash-lite` |
 | OpenRouter | `https://openrouter.ai/api/v1` | `meta-llama/llama-3.3-70b-instruct:free` |
 
 When the LLM answers, the chat shows an **“AI + handbook”** badge; otherwise it shows
