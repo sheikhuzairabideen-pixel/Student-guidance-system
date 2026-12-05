@@ -141,9 +141,32 @@ stable
 set search_path = public, extensions
 as $$
   with q as (
+    -- Build an OR tsquery from the stemmed lexemes of the question.
+    -- websearch_to_tsquery() joins terms with AND, which makes ts_rank collapse
+    -- to ~0 whenever one word is missing (e.g. "library timings"). OR semantics
+    -- reward chunks that match any salient term, which is what hybrid retrieval
+    -- wants; the vector score still carries the semantic signal.
+    --
+    -- Prefix matching (term:*) papers over the English dictionary's own
+    -- inconsistency, e.g. "verify" -> 'verifi' but "verification" -> 'verif'.
+    -- Dropping the last character of longer lexemes lets both meet at 'verif:*'
+    -- without changing the stored tsvector.
     select case
       when coalesce(trim(query_text), '') = '' then null::tsquery
-      else websearch_to_tsquery('english', query_text)
+      else (
+        select to_tsquery(
+          'english',
+          string_agg(
+            case
+              when length(lexeme) > 4
+                then quote_literal(left(lexeme, length(lexeme) - 1)) || ':*'
+              else quote_literal(lexeme)
+            end,
+            ' | '
+          )
+        )
+        from unnest(tsvector_to_array(to_tsvector('english', query_text))) as lexeme
+      )
     end as tsq
   )
   select
