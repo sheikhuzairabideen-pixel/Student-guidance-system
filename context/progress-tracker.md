@@ -4,11 +4,11 @@ Update this file after every meaningful implementation change.
 
 ## Current Phase
 
-- **Feature-complete for v1; verification and documentation in progress.**
+- **v1 complete** — all brief requirements implemented, verified end to end, and published.
 
 ## Current Goal
 
-- Finish end-to-end verification, keep the offline demo path solid, and publish the project to GitHub.
+- Maintain the offline demo path, and treat deployment/LLM mode/CI as optional next steps.
 
 ## Completed
 
@@ -21,7 +21,7 @@ Update this file after every meaningful implementation change.
 - Curated 20 offices in `data/offices.json` with coordinates, services, contacts, visit requirements, and handbook source pages.
 - Generated `data/campus-graph.json` (376 nodes, 412 edges, 20 offices, 20 landmarks) from OSM clipped to the campus polygon.
 - Implemented `java/DijkstraRouter.java` and verified it against the TypeScript router.
-- Implemented section-aware handbook chunking (110 chunks) and hybrid retrieval (pgvector + full-text, local BM25 + hashed-vector fallback).
+- Implemented section-aware handbook chunking (109 chunks) and hybrid retrieval (pgvector + full-text, local BM25 + hashed-vector fallback).
 - Implemented grounded answering with strict citation/office validation and a deterministic extractive fallback.
 - Implemented deterministic intent detection and navigation decisions (visit vs. online vs. clarify).
 - Implemented automatic navigation: asks for location, then builds the route without an explicit directions request.
@@ -36,13 +36,13 @@ Update this file after every meaningful implementation change.
 
 ## In Progress
 
-- Supabase end-to-end verification — **blocked**: Docker Desktop's Linux engine is not running, so `supabase start` cannot launch.
+- None. Supabase migration + seed and the DB-backed hybrid retrieval are verified.
 
-## Next Up
+## Next Up (optional, not required by the brief)
 
-1. Start Docker Desktop manually, run `supabase start`, create `.env.local`, then `npm run db:reset && npm run seed`; confirm `/api/health` returns 200.
-2. Re-run the chat flow against the database-backed hybrid retrieval.
-3. Optional: add API tests to CI and a screenshot to the README.
+1. Add API tests to CI and a screenshot to the README.
+2. Configure an OpenAI-compatible LLM key to exercise generative mode (the deterministic extractive mode is the tested default).
+3. Deploy (Vercel + hosted Postgres/pgvector) and, if wanted, persist anonymous chat history.
 
 ## Open Questions
 
