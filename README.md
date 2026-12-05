@@ -100,6 +100,24 @@ If you switch to OpenAI embeddings, set `EMBEDDING_PROVIDER=openai` **before** i
 
 ---
 
+## Deploy (Vercel Hobby + Supabase Cloud)
+
+Both are free and require **no credit card**.
+
+1. Create a Supabase Cloud project, apply
+   `supabase/migrations/20261204000000_init.sql`, and seed it with the cloud
+   URL/keys in `.env.local` (`npm run seed`).
+2. Import the GitHub repo into Vercel, add `SUPABASE_URL`,
+   `SUPABASE_SERVICE_ROLE_KEY`, `EMBEDDING_PROVIDER=local`, and
+   `EMBEDDING_DIM=384`, then deploy.
+3. Java is not available on Vercel, so navigation uses the TypeScript Dijkstra
+   fallback (routes are identical).
+
+Full step-by-step guide, limits, and troubleshooting:
+[`docs/deploy-vercel-supabase.md`](docs/deploy-vercel-supabase.md).
+
+---
+
 ## Environment variables
 
 | Variable | Default | Purpose |

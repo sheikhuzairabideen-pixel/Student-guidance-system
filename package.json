@@ -2,6 +2,9 @@
   "name": "ku-compass",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
   "description": "AI-powered student guidance and campus navigation for the University of Karachi",
   "scripts": {
     "dev": "next dev",
@@ -12,6 +15,8 @@
     "db:start": "supabase start",
     "db:stop": "supabase stop",
     "db:reset": "supabase db reset",
+    "db:link": "supabase link",
+    "db:push": "supabase db push",
     "seed": "tsx scripts/seed.ts",
     "seed:campus": "tsx scripts/seed-campus.ts",
     "ingest": "tsx scripts/ingest-handbook.ts",
