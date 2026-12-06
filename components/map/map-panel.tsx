@@ -91,8 +91,8 @@ export function MapPanel({
   };
 
   return (
-    <div className="relative h-full w-full overflow-hidden bg-subtle">
-      <div className="absolute inset-0">
+    <div className="flex h-full w-full flex-col overflow-hidden bg-subtle lg:relative lg:block">
+      <div className="relative min-h-[180px] flex-1 lg:absolute lg:inset-0">
         <CampusMap
           offices={offices}
           route={route}
@@ -102,7 +102,7 @@ export function MapPanel({
         />
       </div>
 
-      <div className="pointer-events-none absolute inset-0 z-[900] flex flex-col justify-between p-3 sm:p-4">
+      <div className="z-[900] flex max-h-[46%] shrink-0 flex-col gap-2 overflow-y-auto scroll-thin border-t border-line bg-base p-3 sm:p-4 lg:pointer-events-none lg:absolute lg:inset-0 lg:max-h-none lg:justify-between lg:gap-0 lg:overflow-visible lg:border-0 lg:bg-transparent">
         <div className="pointer-events-auto w-full max-w-[360px] rounded-2xl border border-white/70 glass p-3.5 shadow-[0_18px_40px_-28px_rgba(22,36,28,0.55)]">
           <div className="flex items-center gap-2">
             <span className="grid h-8 w-8 place-items-center rounded-lg bg-accent text-surface">
@@ -197,9 +197,14 @@ export function MapPanel({
           </div>
         </div>
 
-        <div className="pointer-events-auto w-full max-w-[380px] rounded-2xl border border-white/70 glass shadow-[0_18px_40px_-28px_rgba(22,36,28,0.55)]">
+        <div
+          className={cn(
+            "pointer-events-auto w-full max-w-[380px] rounded-2xl border border-white/70 glass shadow-[0_18px_40px_-28px_rgba(22,36,28,0.55)]",
+            !route && "hidden lg:block",
+          )}
+        >
           {route ? (
-            <div className="max-h-[42vh] overflow-y-auto scroll-thin p-3.5">
+            <div className="p-3.5 lg:max-h-[42vh] lg:overflow-y-auto lg:scroll-thin">
               <div className="flex items-start gap-2">
                 <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-accent-soft text-accent">
                   <Footprints className="h-4 w-4" strokeWidth={1.75} />
